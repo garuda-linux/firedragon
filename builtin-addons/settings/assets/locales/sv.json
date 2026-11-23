@@ -70,7 +70,7 @@
         "title": "Fingerprinting",
         "enableRFP": {
           "title": "Aktivera ResistFingerprinting",
-          "description": "ResistFingerprinting är ett bäst i klassen anti-fingerprintingverktyg. Om du behöver inaktivera det, överväga att använda en extension som Canvas Blocker."
+          "description": "MedanResistFingerprinting är det bästa verktyget mot fingeravtryck i sin klass, var medveten om att det också tenderar att förstöra vissa webbplatser."
         },
         "enableLetterboxing": {
           "title": "Aktivera letterboxing",
