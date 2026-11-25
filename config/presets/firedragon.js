@@ -433,6 +433,7 @@ defaultPref("mousewheel.default.delta_multiplier_y", 300); // Adjust mouse wheel
 defaultPref("browser.startup.page", 3);
 // Enable sidebar and add firedragon tools
 defaultPref("sidebar.revamp", true);
+defaultPref("browser.toolbarbuttons.introduced.sidebar-button", false);
 defaultPref("sidebar.main.tools", "history,bookmarks,firedragon-notes@firedragon.garudalinux.org,firedragon-workspaces@firedragon.garudalinux.org");
 // Allow userChrome & userContent CSS
 defaultPref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
