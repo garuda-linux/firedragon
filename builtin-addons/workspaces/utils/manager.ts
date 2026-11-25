@@ -384,37 +384,44 @@ export class WorkspacesManager extends EventEmitter<{
             await Promise.all(
                 (await browser.windows.getAll()).map(async (window) => {
                     const windowId = window.id!,
-                        tabs = await browser.tabs.query({ windowId: windowId, pinned: false }),
+                        tabs = await browser.tabs.query({ windowId: windowId }),
                         workspaceId = (await getWindowData(windowId, 'workspaceId')) ?? DEFAULT_WORKSPACE_ID,
                         tabsToShow: number[] = [],
                         tabsToHide: number[] = [];
-                    let activeTab: number | null = null;
+                    let activeTab: number | null = null,
+                        shouldSetActiveTab = true;
 
                     await Promise.all(
                         tabs.map(async (tab) => {
-                            const [tabWorkspaceId, isActiveTab] = await Promise.all([
-                                getTabData(tab.id!, 'workspaceId'),
-                                getTabData(tab.id!, 'isActiveTab'),
-                            ]);
-                            if ((tabWorkspaceId ?? DEFAULT_WORKSPACE_ID) === workspaceId) {
-                                tabsToShow.push(tab.id!);
-                                if (isActiveTab) {
-                                    activeTab = tab.id!;
-                                }
+                            if (tab.pinned) {
+                                shouldSetActiveTab &&= !tab.active;
                             } else {
-                                tabsToHide.push(tab.id!);
+                                const [tabWorkspaceId, isActiveTab] = await Promise.all([
+                                    getTabData(tab.id!, 'workspaceId'),
+                                    getTabData(tab.id!, 'isActiveTab'),
+                                ]);
+                                if ((tabWorkspaceId ?? DEFAULT_WORKSPACE_ID) === workspaceId) {
+                                    tabsToShow.push(tab.id!);
+                                    if (isActiveTab) {
+                                        activeTab = tab.id!;
+                                    }
+                                } else {
+                                    tabsToHide.push(tab.id!);
+                                }
                             }
                         }),
                     );
 
                     await browser.tabs.show(tabsToShow);
 
-                    if (activeTab) {
-                        await browser.tabs.update(activeTab, { active: true });
-                    } else if (tabsToShow.length > 0) {
-                        await browser.tabs.update(tabsToShow[0], { active: true });
-                    } else {
-                        await browser.tabs.create({ windowId, active: true });
+                    if (shouldSetActiveTab) {
+                        if (activeTab) {
+                            await browser.tabs.update(activeTab, { active: true });
+                        } else if (tabsToShow.length > 0) {
+                            await browser.tabs.update(tabsToShow[0], { active: true });
+                        } else {
+                            await browser.tabs.create({ windowId, active: true });
+                        }
                     }
 
                     await browser.tabs.hide(tabsToHide);
