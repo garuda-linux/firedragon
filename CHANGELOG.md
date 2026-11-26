@@ -1,5 +1,23 @@
 # FireDragon ChangeLog
 
+## [FireDragon v13.14.0](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.0) — 2026-11-26 — [`v13.13.2`…`v13.14.0`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.13.2...v13.14.0)
+
+### 🐛 Bug Fixes
+
+- _(builtin-addons/workspaces)_ Preserve active pinned tabs — [`39027892…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/3902789212026532fcf45df06502fe92e233e5e8)
+- _(config)_ Make sure sidebar button is added in fresh profiles — [`515434e0…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/515434e0aa29cc7ef9454b48ff4cfc968e378484)
+- _(patches)_ Rebase third_party-rust-glean-core-.cargo-checksum.json.patch — [`4583077e…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/4583077e9a005650fefc5348184cd7ac4febc60c)
+- _(builtin-addons/startpage)_ Fix JAR_MANIFESTS — [`80e15674…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/80e15674726fdeb4fc187cfa12a54cf399bb6fab)
+- **builtin-addons/startpage:** _(builtin-addons/startpage)_ Fix JAR_MANIFESTS — [`00af5daa…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/00af5daa4a9f6b10126dea2c978a8750707a3b13)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update to firefox v161.0 — [`0e024bda…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/0e024bdadda591c40153f7032bb1fc8291aa1b1a)
+- _(patches)_ Update librewolf patches to v161.0-1 — [`8085f4c0…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/8085f4c0e3f0e457bb59ee6a9f44a2bef31e9bf2)
+- _(config)_ Update librewolf preset to v161.0-1 — [`8b1a5fd5…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/8b1a5fd53233bc399246949e1f3302b1494d2e63)
+- Update deps — [`bb922d10…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/bb922d10125585583fb9524f892a3b0a480acda8)
+- **builtin-addons/startpage:** Update deps — [`ec88b823…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/ec88b8238beb59767d3321b6bde421846bcfac3e)
+
 ## [FireDragon v13.13.2](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.13.2) — 2026-11-20 — [`v13.13.1`…`v13.13.2`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.13.1...v13.13.2)
 
 ### 🐛 Bug Fixes
