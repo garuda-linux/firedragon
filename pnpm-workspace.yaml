@@ -25,18 +25,18 @@ catalog:
   '@intlify/unplugin-vue-i18n': ^11.2.8
   '@quasar/extras': ^2.1.0
   '@quasar/vite-plugin': ^2.0.2
-  '@unhead/vue': ^3.5.2
+  '@unhead/vue': ^3.5.4
   '@vueuse/core': ^15.1.0
   '@vue/reactivity': ^3.5.46
-  '@wxt-dev/browser': ^0.3.8
+  '@wxt-dev/browser': ^0.3.9
   '@wxt-dev/module-vue': ^1.0.3
-  quasar: ^2.35.6
+  quasar: ^2.36.0
   sass-embedded: ^1.108.2
   tsdown: ^0.23.7
   typescript: ~6.0.3
-  vite: ^8.3.8
+  vite: ^8.4.0
   vite-plugin-vue-devtools: ^8.2.1
   vue: ^3.5.46
-  vue-i18n: ^11.4.23
-  vue-router: ^5.5.1
+  vue-i18n: ^11.4.24
+  vue-router: ^5.5.3
   wxt: ^0.21.5
