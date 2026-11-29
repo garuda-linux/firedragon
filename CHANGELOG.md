@@ -1,5 +1,17 @@
 # FireDragon ChangeLog
 
+## [FireDragon v13.14.1](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.1) — 2026-11-29 — [`v13.14.0`…`v13.14.1`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.14.0...v13.14.1)
+
+### 🐛 Bug Fixes
+
+- _(builtin-addons/startpage)_ Add analog angular plugin — [`80dc5325…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/80dc5325c166680c7923e82f103fe7c2c4dd05bd)
+- **builtin-addons/startpage:** _(builtin-addons/startpage)_ Add analog angular plugin — [`72387dca…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/72387dca1a0433cefadf430944f5f597ee4c54f5)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update deps — [`33eff0c0…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/33eff0c0bdb05ffb8a1e91e39b4f0cae099e2914)
+- **builtin-addons/startpage:** Update deps — [`10cdfd1e…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/10cdfd1ec8eb45b58c21c12342da14ed22073429)
+
 ## [FireDragon v13.14.0](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.0) — 2026-11-26 — [`v13.13.2`…`v13.14.0`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.13.2...v13.14.0)
 
 ### 🐛 Bug Fixes
