@@ -23,6 +23,9 @@
       },
       "SpeechRecognition": {
         "Value": "blocked"
+      },
+      "CustomWidgets": {
+        "Value": "blocked"
       }
     },
     "ContentAnalysis": {
