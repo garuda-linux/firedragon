@@ -772,6 +772,11 @@ lockPref("browser.newtabpage.activity-stream.discoverystream.sections.adAllowedR
 lockPref("browser.newtabpage.activity-stream.feeds.adsfeed", false);
 lockPref("browser.newtabpage.activity-stream.unifiedAds.adsClient.enabled", false);
 
+lockPref("browser.newtabpage.activity-stream.discoverystream.promoCard.enabled", false);
+lockPref("browser.newtabpage.activity-stream.discoverystream.promoCard.visible", false);
+lockPref("browser.newtabpage.activity-stream.newtabAdSize.leaderboard", false);
+lockPref("browser.newtabpage.activity-stream.newtabAdSize.billboard", false);
+
 // Disable Mozilla Ad Routing Service (MARS) unified ads service 
 // https://searchfox.org/firefox-main/rev/202150dcdade5798ca858b843b51b20112b4d061/browser/app/profile/firefox.js#1933-1938
 lockPref("browser.newtabpage.activity-stream.unifiedAds.tiles.enabled", false);
@@ -1019,6 +1024,9 @@ defaultPref("librewolf.externalWallpapers.enabled", false);
 
 // Used for determining if the Mullvad DNS migration should be shown
 defaultPref("librewolf.migration.show_doh_notification", false);
+
+// Tweaks to the Nova design
+defaultPref("librewolf.nova.tweaks", false);
 
 /** ------------------------------
  * [CATEGORY] OVERRIDES
