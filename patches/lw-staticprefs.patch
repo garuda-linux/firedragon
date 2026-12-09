@@ -1,10 +1,10 @@
 Add our own librewolf category to the static prefs file
 ---
 diff --git a/modules/libpref/init/StaticPrefList.yaml b/modules/libpref/init/StaticPrefList.yaml
-index 233832b2af..2b7df72d46 100644
+index 8a27d6eecb..681b6eaa26 100644
 --- a/modules/libpref/init/StaticPrefList.yaml
 +++ b/modules/libpref/init/StaticPrefList.yaml
-@@ -12429,6 +12429,25 @@
+@@ -12480,6 +12480,25 @@
    value: true
    mirror: always
  

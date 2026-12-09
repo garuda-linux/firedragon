@@ -50,7 +50,7 @@ index 2cbb075fbe..90a3f9b110 100644
        class="control-item control-button tooltip-under-controls" data-l10n-attrs="tooltip"
        />
 diff --git a/toolkit/themes/shared/pictureinpicture/player.css b/toolkit/themes/shared/pictureinpicture/player.css
-index c808890f75..337b3e4518 100644
+index 360ec3b2ad..96e5c49df4 100644
 --- a/toolkit/themes/shared/pictureinpicture/player.css
 +++ b/toolkit/themes/shared/pictureinpicture/player.css
 @@ -230,6 +230,8 @@ body:not(:fullscreen) #controls:hover .control-button:disabled {
@@ -79,7 +79,7 @@ index c808890f75..337b3e4518 100644
  #close,
  #unpip {
    background-color: rgba(255, 255, 255, 0.8);
-@@ -320,11 +325,23 @@ body:not(:fullscreen) #controls:hover #timestamp {
+@@ -320,11 +325,22 @@ body:not(:fullscreen) #controls:hover #timestamp {
    fill: var(--close-btn-fill-color);
  }
  
@@ -91,15 +91,14 @@ index c808890f75..337b3e4518 100644
  
 +#piphide {
 +  background-image: url("chrome://global/skin/icons/eye-slash.svg");
-+  right: 50px;
++  inset-inline-end: 50px;
 +  top: 10px;
 +}
 +
 +#piphide[mac="true"] {
-+  right: auto;
-+  left: 50px;
++  inset-inline: 50px auto;
 +}
 +
  #close {
    background-image: url("chrome://global/skin/icons/close.svg");
-   right: 10px;
+   inset-inline-end: 10px;

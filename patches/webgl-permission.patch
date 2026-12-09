@@ -200,7 +200,7 @@ index 9f0aa030d0..9592f0403d 100644
  .popup-notification-icon[popupid^="webauthn-prompt-"] {
    list-style-image: url(chrome://browser/skin/fingerprint.svg);
 diff --git a/dom/canvas/ClientWebGLContext.cpp b/dom/canvas/ClientWebGLContext.cpp
-index 4d3ac22747..730045d375 100644
+index 0856d65506..62fa23d673 100644
 --- a/dom/canvas/ClientWebGLContext.cpp
 +++ b/dom/canvas/ClientWebGLContext.cpp
 @@ -24,7 +24,9 @@
@@ -222,7 +222,7 @@ index 4d3ac22747..730045d375 100644
  
  namespace mozilla {
  
-@@ -926,6 +930,235 @@ void ClientWebGLContext::ResetBitmap() {
+@@ -933,6 +937,235 @@ void ClientWebGLContext::ResetBitmap() {
    Run<RPROC(Resize)>(size);  // No-change resize still clears/resets everything.
  }
  
@@ -458,7 +458,7 @@ index 4d3ac22747..730045d375 100644
  bool ClientWebGLContext::CreateHostContext(const uvec2& requestedSize) {
    MOZ_ASSERT(mDeferContextCreationError.empty());
  
-@@ -937,6 +1170,31 @@ bool ClientWebGLContext::CreateHostContext(const uvec2& requestedSize) {
+@@ -944,6 +1177,31 @@ bool ClientWebGLContext::CreateHostContext(const uvec2& requestedSize) {
        return Err("WebGL disabled, see about:support for why");
      }
  
@@ -491,10 +491,10 @@ index 4d3ac22747..730045d375 100644
      if (StaticPrefs::webgl_disable_fail_if_major_performance_caveat()) {
        options.failIfMajorPerformanceCaveat = false;
 diff --git a/dom/ipc/BrowserParent.cpp b/dom/ipc/BrowserParent.cpp
-index 1ceb22abec..2b3c917566 100644
+index 5d54b2e78d..208c4ac289 100644
 --- a/dom/ipc/BrowserParent.cpp
 +++ b/dom/ipc/BrowserParent.cpp
-@@ -4167,6 +4167,29 @@ mozilla::ipc::IPCResult BrowserParent::RecvShowCanvasPermissionPrompt(
+@@ -4212,6 +4212,29 @@ mozilla::ipc::IPCResult BrowserParent::RecvShowCanvasPermissionPrompt(
    return IPC_OK();
  }
  
@@ -525,10 +525,10 @@ index 1ceb22abec..2b3c917566 100644
      nsIURI* aURI, nsIURI* aLastVisitedURI, const uint32_t& aFlags,
      const uint64_t& aBrowserId) {
 diff --git a/dom/ipc/BrowserParent.h b/dom/ipc/BrowserParent.h
-index 9d1a7a216b..89624d1490 100644
+index ed053be705..d5b459ea52 100644
 --- a/dom/ipc/BrowserParent.h
 +++ b/dom/ipc/BrowserParent.h
-@@ -751,6 +751,8 @@ class BrowserParent final : public PBrowserParent,
+@@ -758,6 +758,8 @@ class BrowserParent final : public PBrowserParent,
    mozilla::ipc::IPCResult RecvShowCanvasPermissionPrompt(
        const nsCString& aOrigin, const bool& aHideDoorHanger);
  
@@ -538,10 +538,10 @@ index 9d1a7a216b..89624d1490 100644
    mozilla::ipc::IPCResult RecvGetSystemFont(nsCString* aFontName);
  
 diff --git a/dom/ipc/PBrowser.ipdl b/dom/ipc/PBrowser.ipdl
-index ab23292ffe..b9135d5e43 100644
+index 0c52be9aa0..1b02aba9ff 100644
 --- a/dom/ipc/PBrowser.ipdl
 +++ b/dom/ipc/PBrowser.ipdl
-@@ -631,6 +631,14 @@ parent:
+@@ -642,6 +642,14 @@ parent:
       */
      async ShowCanvasPermissionPrompt(nsCString aOrigin,
                                       bool aHideDoorHanger);

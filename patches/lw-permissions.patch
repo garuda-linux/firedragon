@@ -25,7 +25,7 @@ index 61a4c0694b..cdce248481 100644
                        data-l10n-id="urlbar-indexed-db-notification-anchor"/>
                <image id="password-notification-icon" class="notification-anchor-icon" role="button"
 diff --git a/browser/components/preferences/config/permissions-data.mjs b/browser/components/preferences/config/permissions-data.mjs
-index 375f4f051c..90d9e8b9da 100644
+index ff637613ae..fd58db02d6 100644
 --- a/browser/components/preferences/config/permissions-data.mjs
 +++ b/browser/components/preferences/config/permissions-data.mjs
 @@ -19,6 +19,7 @@ const lazy = XPCOMUtils.declareLazy({
@@ -170,10 +170,10 @@ index 375f4f051c..90d9e8b9da 100644
        },
        {
 diff --git a/browser/components/preferences/config/privacy.mjs b/browser/components/preferences/config/privacy.mjs
-index bdcbd11cd7..8c13fa23df 100644
+index 3cbbc8b989..c7d5d44454 100644
 --- a/browser/components/preferences/config/privacy.mjs
 +++ b/browser/components/preferences/config/privacy.mjs
-@@ -342,6 +342,9 @@ Preferences.addAll([
+@@ -309,6 +309,9 @@ Preferences.addAll([
    // Fingerprinting Protection
    { id: "privacy.fingerprintingProtection", type: "bool" },
    { id: "privacy.fingerprintingProtection.pbmode", type: "bool" },
@@ -183,7 +183,7 @@ index bdcbd11cd7..8c13fa23df 100644
  
    // Resist Fingerprinting
    { id: "privacy.resistFingerprinting", type: "bool" },
-@@ -4276,6 +4279,21 @@ Preferences.addSetting({
+@@ -4180,6 +4183,21 @@ Preferences.addSetting({
    pref: "privacy.fingerprintingProtection.pbmode",
  });
  
@@ -321,10 +321,10 @@ index 66306f218d..90555f16c5 100644
  
  if CONFIG["MOZ_WIDGET_TOOLKIT"] == "windows":
 diff --git a/browser/themes/shared/jar.inc.mn b/browser/themes/shared/jar.inc.mn
-index 2ee4fc2ce2..9f74b88b06 100644
+index 787bc2c17d..c1f70e89f1 100644
 --- a/browser/themes/shared/jar.inc.mn
 +++ b/browser/themes/shared/jar.inc.mn
-@@ -245,6 +245,7 @@
+@@ -238,6 +238,7 @@
    skin/classic/browser/history-20.svg                 (../shared/icons/history-20.svg)
    skin/classic/browser/home.svg                       (../shared/icons/home.svg)
    skin/classic/browser/import.svg                     (../shared/icons/import.svg)
@@ -332,7 +332,7 @@ index 2ee4fc2ce2..9f74b88b06 100644
    skin/classic/browser/labs-16.svg                    (../shared/icons/labs-16.svg)
    skin/classic/browser/library.svg                    (../shared/icons/library.svg)
    skin/classic/browser/lightning-bolt.svg             (../shared/icons/lightning-bolt.svg)
-@@ -292,6 +293,8 @@
+@@ -283,6 +284,8 @@
    skin/classic/browser/translations.svg               (../shared/icons/translations.svg)
    skin/classic/browser/thumb-down.svg                 (../shared/icons/thumb-down.svg)
    skin/classic/browser/topsites.svg                   (../shared/icons/topsites.svg)
@@ -341,22 +341,3 @@ index 2ee4fc2ce2..9f74b88b06 100644
    skin/classic/browser/window.svg                     (../shared/icons/window.svg)
    skin/classic/browser/window-firefox.svg             (../shared/icons/window-firefox.svg)
  
-diff --git a/browser/themes/shared/preferences/privacy.css b/browser/themes/shared/preferences/privacy.css
-index e4016851dd..bdcea8b015 100644
---- a/browser/themes/shared/preferences/privacy.css
-+++ b/browser/themes/shared/preferences/privacy.css
-@@ -37,6 +37,14 @@
-   list-style-image: url(chrome://browser/skin/notification-icons/xr.svg);
- }
- 
-+.drm-icon {
-+  list-style-image: url(chrome://browser/skin/drm-icon.svg);
-+}
-+
-+.webgl-icon {
-+  list-style-image: url(chrome://browser/skin/webgl.svg);
-+}
-+
- .camera-icon {
-   list-style-image: url(chrome://browser/skin/notification-icons/camera.svg);
- }

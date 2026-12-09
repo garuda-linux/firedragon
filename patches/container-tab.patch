@@ -1,7 +1,7 @@
 Add a new shortcut to open a new tab inside the current container. This patch also always makes the settings open in the default container when opened via the appmenu
 ---
 diff --git a/browser/base/content/browser-commands.js b/browser/base/content/browser-commands.js
-index 757c5b1661..c95857e01e 100644
+index ea5aebcd3d..9a02b9bbc8 100644
 --- a/browser/base/content/browser-commands.js
 +++ b/browser/base/content/browser-commands.js
 @@ -225,7 +225,7 @@ var BrowserCommands = {
@@ -45,7 +45,7 @@ index 01ae38c20c..41989477da 100644
           modifiers="accel"/>
  #ifndef XP_MACOSX
 diff --git a/browser/base/content/browser-sets.js b/browser/base/content/browser-sets.js
-index cd16207f16..4c39e31bbf 100644
+index f29d8b168a..9aaf4cb346 100644
 --- a/browser/base/content/browser-sets.js
 +++ b/browser/base/content/browser-sets.js
 @@ -44,6 +44,12 @@ document.addEventListener(
@@ -62,10 +62,10 @@ index cd16207f16..4c39e31bbf 100644
              BrowserCommands.openFileWindow();
              break;
 diff --git a/browser/base/content/utilityOverlay.js b/browser/base/content/utilityOverlay.js
-index 3b8782f6fc..ce8c723dc7 100644
+index 397864627f..3510ced828 100644
 --- a/browser/base/content/utilityOverlay.js
 +++ b/browser/base/content/utilityOverlay.js
-@@ -489,7 +489,8 @@ async function openPreferences(paneID, extraArgs) {
+@@ -485,7 +485,8 @@ async function openPreferences(paneID, extraArgs) {
          replaceQueryString: true,
          triggeringPrincipal:
            Services.scriptSecurityManager.getSystemPrincipal(),
@@ -75,7 +75,7 @@ index 3b8782f6fc..ce8c723dc7 100644
      );
      if (newLoad) {
        newLoad = !win.switchToTabHavingURI(
-@@ -500,7 +501,8 @@ async function openPreferences(paneID, extraArgs) {
+@@ -496,7 +497,8 @@ async function openPreferences(paneID, extraArgs) {
            replaceQueryString: true,
            triggeringPrincipal:
              Services.scriptSecurityManager.getSystemPrincipal(),
@@ -86,7 +86,7 @@ index 3b8782f6fc..ce8c723dc7 100644
      }
      browser = win.gBrowser.selectedBrowser;
 diff --git a/browser/components/customkeys/CustomKeysParent.sys.mjs b/browser/components/customkeys/CustomKeysParent.sys.mjs
-index ccb9177ea9..76adcd062f 100644
+index 88ebf137e7..95b42a3800 100644
 --- a/browser/components/customkeys/CustomKeysParent.sys.mjs
 +++ b/browser/components/customkeys/CustomKeysParent.sys.mjs
 @@ -117,6 +117,7 @@ export class CustomKeysParent extends JSWindowActorParent {

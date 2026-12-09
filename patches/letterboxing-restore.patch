@@ -1,7 +1,7 @@
 Observe the selected browser's parent on tab selection for letterboxing, to ensure resizing works after a session is restored with multiple tabs
 ---
 diff --git a/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs b/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs
-index d11f8a011f..021d51eff7 100644
+index 96a58c7665..0c04a17bf9 100644
 --- a/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs
 +++ b/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs
 @@ -119,6 +119,12 @@ class _RFPHelper {

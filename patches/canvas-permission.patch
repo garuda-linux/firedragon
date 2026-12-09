@@ -131,7 +131,7 @@ index 7b16ea212a..10a3472044 100644
  XPCOMUtils.defineLazyPreferenceGetter(
    SitePermissions,
 diff --git a/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs b/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs
-index f82d7309e1..d11f8a011f 100644
+index 0a5c20e341..96a58c7665 100644
 --- a/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs
 +++ b/toolkit/components/resistfingerprinting/RFPHelper.sys.mjs
 @@ -208,8 +208,14 @@ class _RFPHelper {

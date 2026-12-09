@@ -1,5 +1,35 @@
 Various changes to have telemetry and data reporting be disabled during build time and also disable telemetry during compilation
 ---
+diff --git a/browser/components/BrowserComponents.manifest b/browser/components/BrowserComponents.manifest
+index 4c2820d7a8..879f173469 100644
+--- a/browser/components/BrowserComponents.manifest
++++ b/browser/components/BrowserComponents.manifest
+@@ -231,8 +231,8 @@ category browser-idle-startup moz-src:///browser/components/shell/StartupOSInteg
+ 
+ # Note that these telemetry entries schedule their own idle tasks,
+ # so they are guaranteed to run after everything else.
+-category browser-idle-startup moz-src:///browser/components/StartupTelemetry.sys.mjs StartupTelemetry.browserIdleStartup
+-category browser-best-effort-idle-startup moz-src:///browser/components/StartupTelemetry.sys.mjs StartupTelemetry.bestEffortIdleStartup
++# category browser-idle-startup moz-src:///browser/components/StartupTelemetry.sys.mjs StartupTelemetry.browserIdleStartup
++# category browser-best-effort-idle-startup moz-src:///browser/components/StartupTelemetry.sys.mjs StartupTelemetry.bestEffortIdleStartup
+ 
+ # App shutdown consumers
+ category browser-quit-application-granted resource:///modules/BrowserUsageTelemetry.sys.mjs BrowserUsageTelemetry.uninit
+diff --git a/browser/extensions/newtab/lib/TelemetryFeed.sys.mjs b/browser/extensions/newtab/lib/TelemetryFeed.sys.mjs
+index 63f3ce6f04..489d8d3988 100644
+--- a/browser/extensions/newtab/lib/TelemetryFeed.sys.mjs
++++ b/browser/extensions/newtab/lib/TelemetryFeed.sys.mjs
+@@ -2411,6 +2411,10 @@ export class TelemetryFeed {
+   }
+ 
+   async onAction(action) {
++    if (!this.telemetryEnabled && action.type !== at.UNINIT) {
++      return;
++    }
++
+     // These all go to one place, so they are matched as a set rather than as
+     // a branch each in the switch below.
+     if (WALLPAPER_USER_EVENTS.has(action.type)) {
 diff --git a/browser/moz.configure b/browser/moz.configure
 index 8979a2e4e8..70822ffc47 100644
 --- a/browser/moz.configure
@@ -35,23 +65,23 @@ index a867365e94..e5c51d9573 100644
  
  def arcrc_path():
 diff --git a/python/sites/mach.txt b/python/sites/mach.txt
-index ebdb045102..909a26595d 100644
+index 8559159102..e0e6554502 100644
 --- a/python/sites/mach.txt
 +++ b/python/sites/mach.txt
 @@ -58,7 +58,7 @@ pth:xpcom/geckoprocesstypes_generator
  pth:xpcom/idl-parser
  # glean-sdk may not be installable if a wheel isn't available
  # and it has to be built from source.
--pypi-optional:glean-sdk==71.0.0:telemetry will not be collected
-+# pypi-optional:glean-sdk==71.0.0:telemetry will not be collected
+-pypi-optional:glean-sdk==71.2.0:telemetry will not be collected
++# pypi-optional:glean-sdk==71.2.0:telemetry will not be collected
  pypi-optional:orjson>=3.10:json operations will be slower in various tools
  # Mach gracefully handles the case where `psutil` is unavailable.
  # We aren't (yet) able to pin packages in automation, so we have to
 diff --git a/third_party/rust/glean-core/src/core/mod.rs b/third_party/rust/glean-core/src/core/mod.rs
-index 7acb55c724..6a799f6ebe 100644
+index 4018722271..b7618cb19f 100644
 --- a/third_party/rust/glean-core/src/core/mod.rs
 +++ b/third_party/rust/glean-core/src/core/mod.rs
-@@ -880,7 +880,8 @@ impl Glean {
+@@ -985,7 +985,8 @@ impl Glean {
      ///
      /// When upload is disabled, no data will be recorded.
      pub fn is_upload_enabled(&self) -> bool {
@@ -62,10 +92,10 @@ index 7acb55c724..6a799f6ebe 100644
  
      /// Check if a ping is enabled.
 diff --git a/third_party/rust/glean-core/src/lib.rs b/third_party/rust/glean-core/src/lib.rs
-index eba801057f..6265bb0dbc 100644
+index fda3991475..0d658c242a 100644
 --- a/third_party/rust/glean-core/src/lib.rs
 +++ b/third_party/rust/glean-core/src/lib.rs
-@@ -935,6 +935,7 @@ pub extern "C" fn glean_enable_logging() {
+@@ -982,6 +982,7 @@ pub extern "C" fn glean_enable_logging() {
  /// **DEPRECATION NOTICE**:
  /// This API is deprecated. Use `set_collection_enabled` instead.
  pub fn glean_set_upload_enabled(enabled: bool) {
@@ -73,7 +103,7 @@ index eba801057f..6265bb0dbc 100644
      if !was_initialize_called() {
          return;
      }
-@@ -970,6 +971,8 @@ pub fn glean_set_upload_enabled(enabled: bool) {
+@@ -1017,6 +1018,8 @@ pub fn glean_set_upload_enabled(enabled: bool) {
  ///
  /// This replaces `set_upload_enabled`.
  pub fn glean_set_collection_enabled(enabled: bool) {
@@ -83,7 +113,7 @@ index eba801057f..6265bb0dbc 100644
  }
  
 diff --git a/toolkit/components/telemetry/core/Telemetry.cpp b/toolkit/components/telemetry/core/Telemetry.cpp
-index ab764887e3..de45044228 100644
+index ab764887e3..b121621e5c 100644
 --- a/toolkit/components/telemetry/core/Telemetry.cpp
 +++ b/toolkit/components/telemetry/core/Telemetry.cpp
 @@ -551,7 +551,7 @@ TelemetryImpl::GetCanRecordBase(bool* ret) {

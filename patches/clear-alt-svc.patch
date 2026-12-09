@@ -1,7 +1,7 @@
 Clear the alt-svc cache on session end, to prevent potential fingerprinting
 ---
 diff --git a/netwerk/protocol/http/nsHttpHandler.cpp b/netwerk/protocol/http/nsHttpHandler.cpp
-index 2dae4d2d9a..506f929b99 100644
+index a71612dcd9..1025b6b1c1 100644
 --- a/netwerk/protocol/http/nsHttpHandler.cpp
 +++ b/netwerk/protocol/http/nsHttpHandler.cpp
 @@ -8,6 +8,7 @@
@@ -12,7 +12,7 @@ index 2dae4d2d9a..506f929b99 100644
  #include "EventTokenBucket.h"
  #include "HttpLog.h"
  #include "LoadContextInfo.h"
-@@ -2300,6 +2301,11 @@ nsHttpHandler::Observe(nsISupports* subject, const char* topic,
+@@ -2299,6 +2300,11 @@ nsHttpHandler::Observe(nsISupports* subject, const char* topic,
      // clear cache of all authentication credentials.
      mAuthCache->ClearAll();
      mPrivateAuthCache->ClearAll();

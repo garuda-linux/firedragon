@@ -1,10 +1,10 @@
 Allow setting which remote settings buckets are allowed to be fetched remotely or via bundled dump.
 ---
 diff --git a/services/settings/RemoteSettings.worker.mjs b/services/settings/RemoteSettings.worker.mjs
-index 3e4e915c13..f7840d56d5 100644
+index fe4eb19fb9..23c4be1b65 100644
 --- a/services/settings/RemoteSettings.worker.mjs
 +++ b/services/settings/RemoteSettings.worker.mjs
-@@ -62,12 +62,21 @@ const Agent = {
+@@ -60,12 +60,21 @@ const Agent = {
     *
     * @param {string} bucket
     * @param {string} collection
@@ -29,10 +29,10 @@ index 3e4e915c13..f7840d56d5 100644
      if (records === null) {
        // Return -1 if file is missing.
 diff --git a/services/settings/RemoteSettingsClient.sys.mjs b/services/settings/RemoteSettingsClient.sys.mjs
-index 05e0799b9a..ec6ee574ea 100644
+index 6f87098364..9d40ee9cba 100644
 --- a/services/settings/RemoteSettingsClient.sys.mjs
 +++ b/services/settings/RemoteSettingsClient.sys.mjs
-@@ -209,12 +209,27 @@ class AttachmentDownloader extends Downloader {
+@@ -216,12 +216,27 @@ class AttachmentDownloader extends Downloader {
      return cacheImpl;
    }
  
@@ -60,7 +60,7 @@ index 05e0799b9a..ec6ee574ea 100644
      await lazy.UptakeTelemetry.report(
        lazy.UptakeTelemetry.STATUS.DOWNLOAD_START,
        {
-@@ -591,7 +606,9 @@ export class RemoteSettingsClient extends EventEmitter {
+@@ -604,7 +619,9 @@ export class RemoteSettingsClient extends EventEmitter {
        }
        ({ data } = await lazy.SharedUtils.loadJSONDump(
          this.bucketName,
@@ -71,7 +71,7 @@ index 05e0799b9a..ec6ee574ea 100644
        ));
        if (data !== null) {
          lazy.console.info(`${this.identifier} falling back to JSON dump`);
-@@ -661,6 +678,16 @@ export class RemoteSettingsClient extends EventEmitter {
+@@ -674,6 +691,16 @@ export class RemoteSettingsClient extends EventEmitter {
        return;
      }
  
@@ -88,7 +88,7 @@ index 05e0799b9a..ec6ee574ea 100644
      // We want to know which timestamp we are expected to obtain in order to leverage
      // cache busting. We don't provide ETag because we don't want a 304.
      const { changes } = await lazy.Utils.fetchLatestChanges(
-@@ -1050,7 +1077,9 @@ export class RemoteSettingsClient extends EventEmitter {
+@@ -1074,7 +1101,9 @@ export class RemoteSettingsClient extends EventEmitter {
      lazy.console.info(`${this.identifier} try to restore dump`);
      const result = await lazy.RemoteSettingsWorker.importJSONDump(
        this.bucketName,
@@ -100,30 +100,17 @@ index 05e0799b9a..ec6ee574ea 100644
      if (result < 0) {
        lazy.console.debug(`${this.identifier} no dump available`);
 diff --git a/services/settings/RemoteSettingsWorker.sys.mjs b/services/settings/RemoteSettingsWorker.sys.mjs
-index 57bfb3f3d5..464bd6cc36 100644
+index 39d3f19a59..2dd4c286eb 100644
 --- a/services/settings/RemoteSettingsWorker.sys.mjs
 +++ b/services/settings/RemoteSettingsWorker.sys.mjs
-@@ -162,10 +162,19 @@ class Worker {
-     ]);
+@@ -134,8 +134,8 @@ class Worker {
+     return this._execute("canonicalStringify", [records, timestamp]);
    }
  
 -  async importJSONDump(bucket, collection) {
--    return this._execute("importJSONDump", [bucket, collection], {
--      mustComplete: true,
--    });
-+  async importJSONDump(
-+    bucket,
-+    collection,
-+    allowedCollections,
-+    allowedCollectionsFromDump
-+  ) {
-+    return this._execute(
-+      "importJSONDump",
-+      [bucket, collection, allowedCollections, allowedCollectionsFromDump],
-+      {
-+        mustComplete: true,
-+      }
-+    );
+-    return this._execute("importJSONDump", [bucket, collection]);
++  async importJSONDump(bucket, collection, allowedCollections, allowedCollectionsFromDump) {
++    return this._execute("importJSONDump", [bucket, collection, allowedCollections, allowedCollectionsFromDump]);
    }
  
    async checkFileHash(filepath, size, hash) {
@@ -301,7 +288,7 @@ index 2da52f9719..09358db981 100644
        serverTimeMillis,
        backoffSeconds,
 diff --git a/services/settings/remote-settings.sys.mjs b/services/settings/remote-settings.sys.mjs
-index 959b907250..c60f5a8409 100644
+index 685b9c1c1a..ac97465ac8 100644
 --- a/services/settings/remote-settings.sys.mjs
 +++ b/services/settings/remote-settings.sys.mjs
 @@ -16,6 +16,7 @@ ChromeUtils.defineESModuleGetters(lazy, {
@@ -330,7 +317,7 @@ index 959b907250..c60f5a8409 100644
            // The startup bundles contain both main and preview changesets.
            // Importing both increases complexity down the line, and brings no value.
 diff --git a/toolkit/components/search/ConfigSearchEngine.sys.mjs b/toolkit/components/search/ConfigSearchEngine.sys.mjs
-index 907ff865e1..87abda79cd 100644
+index ca0845694b..e7c3fb7a75 100644
 --- a/toolkit/components/search/ConfigSearchEngine.sys.mjs
 +++ b/toolkit/components/search/ConfigSearchEngine.sys.mjs
 @@ -192,7 +192,7 @@ class IconHandler {

@@ -1,7 +1,7 @@
 Add a translate option to the context menu
 ---
 diff --git a/browser/base/content/browser-context.inc.xhtml b/browser/base/content/browser-context.inc.xhtml
-index e4c9273b06..0fe1401a26 100644
+index 3b1e292a8e..ff449ba986 100644
 --- a/browser/base/content/browser-context.inc.xhtml
 +++ b/browser/base/content/browser-context.inc.xhtml
 @@ -392,6 +392,8 @@
@@ -28,10 +28,10 @@ index 66ccc43307..3bbf0a29d5 100644
            gContextMenu.showOnlyThisFrame();
            break;
 diff --git a/browser/base/content/nsContextMenu.sys.mjs b/browser/base/content/nsContextMenu.sys.mjs
-index 243667f0e1..8b6bf938c0 100644
+index 78158d0e07..eff897ca3d 100644
 --- a/browser/base/content/nsContextMenu.sys.mjs
 +++ b/browser/base/content/nsContextMenu.sys.mjs
-@@ -933,6 +933,7 @@ export class nsContextMenu {
+@@ -943,6 +943,7 @@ export class nsContextMenu {
  
      this.showAndFormatSearchContextItem();
      this.showTranslateSelectionItem();
@@ -39,7 +39,7 @@ index 243667f0e1..8b6bf938c0 100644
      this.showItem(
        "context-turn-on-highlight-menu",
        this.isTextSelected &&
-@@ -2681,6 +2682,42 @@ export class nsContextMenu {
+@@ -2669,6 +2670,42 @@ export class nsContextMenu {
      );
    }
  

@@ -23,7 +23,7 @@ index a6dccf2cff..caa27c0a9f 100644
  
  const PREDEFINED = Object.keys(INFERENCE_PAD_PRESETS);
 diff --git a/toolkit/components/ml/content/EngineProcess.sys.mjs b/toolkit/components/ml/content/EngineProcess.sys.mjs
-index 059df6d7ad..8e12594fe9 100644
+index 27081608db..e4bfcf287d 100644
 --- a/toolkit/components/ml/content/EngineProcess.sys.mjs
 +++ b/toolkit/components/ml/content/EngineProcess.sys.mjs
 @@ -36,7 +36,7 @@ export const BACKENDS = Object.freeze({
