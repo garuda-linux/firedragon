@@ -1,8 +1,16 @@
 diff --git a/browser/components/preferences/preferences.js b/browser/components/preferences/preferences.js
-index df1663c5a74c..c3ddd0ac6ac1 100644
+index 3d1fb3e7de7a..a8fa6fc6575a 100644
 --- a/browser/components/preferences/preferences.js
 +++ b/browser/components/preferences/preferences.js
-@@ -383,6 +383,7 @@ const CONFIG_PANES = Object.freeze({
+@@ -304,7 +304,6 @@ const CONFIG_PANES = Object.freeze({
+       "httpsOnly",
+       "networkProxy",
+       "privacyPanel",
+-      "browsingProtection",
+       "certificates",
+     ],
+   },
+@@ -372,6 +371,7 @@ const CONFIG_PANES = Object.freeze({
      iconSrc: "chrome://browser/skin/personal-info-16.svg",
      module:
        "chrome://browser/content/preferences/config/passwords-autofill.mjs",
@@ -10,7 +18,7 @@ index df1663c5a74c..c3ddd0ac6ac1 100644
    },
    manageMemories: {
      parent: "personalizeSmartWindow",
-@@ -398,6 +399,7 @@ const CONFIG_PANES = Object.freeze({
+@@ -389,6 +389,7 @@ const CONFIG_PANES = Object.freeze({
      iconSrc: "chrome://browser/skin/payment-methods-16.svg",
      module:
        "chrome://browser/content/preferences/config/passwords-autofill.mjs",
@@ -18,7 +26,7 @@ index df1663c5a74c..c3ddd0ac6ac1 100644
    },
    profiles: {
      parent: srdSectionEnabled("sync") ? "sync" : "general",
-@@ -407,7 +409,7 @@ const CONFIG_PANES = Object.freeze({
+@@ -398,7 +399,7 @@ const CONFIG_PANES = Object.freeze({
    permissionsData: {
      l10nId: "permissions-data-section",
      iconSrc: "chrome://browser/skin/permissions.svg",
@@ -27,7 +35,7 @@ index df1663c5a74c..c3ddd0ac6ac1 100644
      module: "chrome://browser/content/preferences/config/permissions-data.mjs",
      visible: () => srdSectionEnabled("permissionsData"),
    },
-@@ -439,7 +441,7 @@ const CONFIG_PANES = Object.freeze({
+@@ -437,7 +438,7 @@ const CONFIG_PANES = Object.freeze({
      groupIds: ["passwords", "payments", "addresses", "personalInfo"],
      module:
        "chrome://browser/content/preferences/config/passwords-autofill.mjs",
