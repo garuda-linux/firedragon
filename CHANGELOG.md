@@ -1,5 +1,21 @@
 # FireDragon ChangeLog
 
+## [FireDragon v13.15.0](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.0) — 2026-12-09 — [`v13.14.1`…`v13.15.0`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.14.1...v13.15.0)
+
+### 🐛 Bug Fixes
+
+- Remove private tab due to incompatibilities — [`b0469783…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/b0469783f82d8c39f023ea27e973f52e028b8a1b)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update to firefox v162.0 — [`2e049596…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/2e0495965e4201205b6ce42b60d6a916131c3690)
+- _(patches)_ Update librewolf patches to v162.0-1 — [`86ac5f45…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/86ac5f45f2df37c8775f1bcea64e39aba6ac247d)
+- _(config)_ Update librewolf preset to v162.0-1 — [`7d33acc3…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/7d33acc3ee26c89018e96696bd70caa9fc540880)
+- _(distribution)_ Update policy from librewolf v162.0 — [`87ff481c…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/87ff481cf6b6e4bc4cb98061842ebb606b3239d7)
+- _(patches)_ Rebase build patckes on v162.0 — [`ddb2bf2f…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/ddb2bf2ff0100eaa72824ff7778e1e299d8d00b7)
+- Update deps — [`9064256e…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/9064256e091032e5e76f42e3c43632456c6463b0)
+- **builtin-addons/startpage:** Update deps — [`0cd0a23d…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/0cd0a23d12564563d6bd28528cffd60f080036c3)
+
 ## [FireDragon v13.14.1](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.14.1) — 2026-11-29 — [`v13.14.0`…`v13.14.1`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.14.0...v13.14.1)
 
 ### 🐛 Bug Fixes
