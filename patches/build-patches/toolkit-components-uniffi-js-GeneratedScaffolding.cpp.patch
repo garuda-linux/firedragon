@@ -1,0 +1,2897 @@
+diff --git a/toolkit/components/uniffi-js/GeneratedScaffolding.cpp b/toolkit/components/uniffi-js/GeneratedScaffolding.cpp
+index 1ad50dcfc259..39308c3103ef 100644
+--- a/toolkit/components/uniffi-js/GeneratedScaffolding.cpp
++++ b/toolkit/components/uniffi-js/GeneratedScaffolding.cpp
+@@ -473,7 +473,9 @@ extern "C" {
+   uint16_t uniffi_fxcontainers_checksum_func_normalize_site();
+   uint16_t uniffi_fxcontainers_checksum_func_resolve_color();
+   uint16_t uniffi_fxcontainers_checksum_method_containersstore_create();
++  uint16_t uniffi_fxcontainers_checksum_method_containersstore_create_firedragon_private_container();
+   uint16_t uniffi_fxcontainers_checksum_method_containersstore_create_for_policy();
++  uint16_t uniffi_fxcontainers_checksum_method_containersstore_get_firedragon_private_container();
+   uint16_t uniffi_fxcontainers_checksum_method_containersstore_get_site_association();
+   uint16_t uniffi_fxcontainers_checksum_method_containersstore_get_site_associations();
+   uint16_t uniffi_fxcontainers_checksum_method_containersstore_lookup_site_association();
+@@ -509,7 +511,9 @@ extern "C" {
+   RustBuffer uniffi_fxcontainers_fn_func_normalize_site(RustBuffer, RustCallStatus*);
+   RustBuffer uniffi_fxcontainers_fn_func_resolve_color(RustBuffer, RustCallStatus*);
+   RustBuffer uniffi_fxcontainers_fn_method_containersstore_create(uint64_t, RustBuffer, RustBuffer, RustBuffer, RustCallStatus*);
++  RustBuffer uniffi_fxcontainers_fn_method_containersstore_create_firedragon_private_container(uint64_t, RustCallStatus*);
+   RustBuffer uniffi_fxcontainers_fn_method_containersstore_create_for_policy(uint64_t, RustBuffer, RustCallStatus*);
++  RustBuffer uniffi_fxcontainers_fn_method_containersstore_get_firedragon_private_container(uint64_t, RustCallStatus*);
+   uint32_t uniffi_fxcontainers_fn_method_containersstore_get_site_association(uint64_t, RustBuffer, RustCallStatus*);
+   RustBuffer uniffi_fxcontainers_fn_method_containersstore_get_site_associations(uint64_t, RustBuffer, RustCallStatus*);
+   uint32_t uniffi_fxcontainers_fn_method_containersstore_lookup_site_association(uint64_t, RustBuffer, RustCallStatus*);
+@@ -9702,7 +9706,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler324 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler326 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mPath{};
+@@ -9745,7 +9749,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler325 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler327 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -9788,7 +9792,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler326 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler328 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -9831,7 +9835,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler327 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler329 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -9874,7 +9878,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler328 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler330 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -9917,7 +9921,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler329 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler331 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -9960,7 +9964,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler330 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler332 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10003,7 +10007,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler331 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler333 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10040,7 +10044,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler332 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler334 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10077,7 +10081,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler333 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler335 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10120,7 +10124,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler334 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler336 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10163,7 +10167,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler335 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler337 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10206,7 +10210,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler336 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler338 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10243,7 +10247,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler337 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler339 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10280,7 +10284,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler338 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler340 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10323,7 +10327,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler339 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler341 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10360,7 +10364,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler340 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler342 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10403,7 +10407,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler341 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler343 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10446,7 +10450,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler342 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler344 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10489,7 +10493,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler343 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler345 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10532,7 +10536,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler344 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler346 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10575,7 +10579,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler345 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler347 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10612,7 +10616,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler346 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler348 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10655,7 +10659,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler347 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler349 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10692,7 +10696,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler348 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler350 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10729,7 +10733,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler349 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler351 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10778,7 +10782,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler350 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler352 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10813,7 +10817,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler351 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler353 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10854,7 +10858,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler352 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler354 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10889,7 +10893,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler353 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler355 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10918,7 +10922,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler354 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler356 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10947,7 +10951,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler355 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler357 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -10976,7 +10980,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler356 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler358 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -11011,7 +11015,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler357 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler359 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -11040,7 +11044,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler358 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler360 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -11075,7 +11079,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler359 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler361 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -11124,7 +11128,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler360 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler362 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -11153,7 +11157,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler361 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler363 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle123 mUniffiPtr{};
+@@ -11182,7 +11186,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler362 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler364 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11225,7 +11229,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler363 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler365 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11268,7 +11272,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler364 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler366 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11305,7 +11309,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler365 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler367 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11334,7 +11338,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler366 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler368 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11363,7 +11367,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler367 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler369 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11400,7 +11404,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler368 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler370 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11441,7 +11445,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler369 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler371 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11476,7 +11480,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler370 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler372 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11505,7 +11509,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler371 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler373 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11542,7 +11546,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler372 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler374 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11571,7 +11575,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler373 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler375 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle133 mUniffiPtr{};
+@@ -11600,7 +11604,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler374 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler376 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mDbPath{};
+@@ -11643,7 +11647,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler375 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler377 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11684,7 +11688,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler376 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler378 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11733,7 +11737,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler377 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler379 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11780,7 +11784,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler378 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler380 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11809,7 +11813,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler379 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler381 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11838,7 +11842,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler380 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler382 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11887,7 +11891,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler381 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler383 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11930,7 +11934,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler382 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler384 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11959,7 +11963,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler383 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler385 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle2717 mUniffiPtr{};
+@@ -11996,7 +12000,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler384 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler386 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12033,7 +12037,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler385 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler387 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12076,7 +12080,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler386 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler388 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12113,7 +12117,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler387 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler389 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12156,7 +12160,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler388 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler390 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12199,7 +12203,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler389 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler391 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12228,7 +12232,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler390 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler392 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12257,7 +12261,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler391 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler393 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle163 mUniffiPtr{};
+@@ -12286,7 +12290,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler392 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler394 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mStorageDir{};
+@@ -12329,7 +12333,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler393 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler395 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle145 mUniffiPtr{};
+@@ -12366,7 +12370,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler394 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler396 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle145 mUniffiPtr{};
+@@ -12409,7 +12413,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler395 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler397 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle145 mUniffiPtr{};
+@@ -12446,7 +12450,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler396 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler398 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle145 mUniffiPtr{};
+@@ -12481,7 +12485,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler397 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler399 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+ 
+@@ -12508,7 +12512,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler398 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler400 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12551,7 +12555,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler399 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler401 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12594,7 +12598,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler400 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler402 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12629,7 +12633,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler401 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler403 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12664,7 +12668,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler402 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler404 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12699,7 +12703,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler403 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler405 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12740,7 +12744,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler404 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler406 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3110 mUniffiPtr{};
+@@ -12775,7 +12779,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler405 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler407 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mPath{};
+@@ -12818,7 +12822,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler406 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler408 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -12855,7 +12859,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler407 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler409 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -12884,7 +12888,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler408 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler410 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -12913,7 +12917,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler409 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler411 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -12948,7 +12952,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler410 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler412 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -12983,7 +12987,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler411 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler413 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13018,7 +13022,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler412 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler414 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13061,7 +13065,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler413 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler415 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13116,7 +13120,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler414 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler416 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13153,7 +13157,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler415 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler417 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13196,7 +13200,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler416 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler418 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13239,7 +13243,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler417 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler419 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13274,7 +13278,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler418 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler420 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13317,7 +13321,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler419 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler421 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13360,7 +13364,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler420 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler422 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13403,7 +13407,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler421 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler423 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle236 mUniffiPtr{};
+@@ -13446,7 +13450,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler422 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler424 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+ 
+@@ -13473,7 +13477,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler423 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler425 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13510,7 +13514,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler424 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler426 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13553,7 +13557,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler425 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler427 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13596,7 +13600,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler426 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler428 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13645,7 +13649,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler427 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler429 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13688,7 +13692,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler428 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler430 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13731,7 +13735,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler429 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler431 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle237 mUniffiPtr{};
+@@ -13774,7 +13778,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler430 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler432 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle255 mUniffiPtr{};
+@@ -13823,7 +13827,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler431 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler433 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle255 mUniffiPtr{};
+@@ -13878,7 +13882,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler432 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler434 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle255 mUniffiPtr{};
+@@ -13915,7 +13919,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler433 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler435 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle255 mUniffiPtr{};
+@@ -13964,7 +13968,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler434 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler436 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle255 mUniffiPtr{};
+@@ -14007,7 +14011,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler435 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler437 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14050,7 +14054,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler436 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler438 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14093,7 +14097,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler437 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler439 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14130,7 +14134,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler438 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler440 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14159,7 +14163,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler439 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler441 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14188,7 +14192,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler440 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler442 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14225,7 +14229,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler441 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler443 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14260,7 +14264,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler442 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler444 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14301,7 +14305,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler443 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler445 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14336,7 +14340,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler444 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler446 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14365,7 +14369,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler445 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler447 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14402,7 +14406,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler446 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler448 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14431,7 +14435,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler447 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler449 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle252 mUniffiPtr{};
+@@ -14460,7 +14464,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler448 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler450 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mPath{};
+@@ -14497,7 +14501,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler449 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler451 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14534,7 +14538,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler450 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler452 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14563,7 +14567,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler451 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler453 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14600,7 +14604,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler452 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler454 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14637,7 +14641,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler453 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler455 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14666,7 +14670,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler454 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler456 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14701,7 +14705,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler455 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler457 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle3709 mUniffiPtr{};
+@@ -14736,9 +14740,9 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler456 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler458 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler456() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler458() : UniffiAsyncCallHandler(
+         ffi_viaduct_rust_future_poll_rust_buffer,
+         ffi_viaduct_rust_future_free_rust_buffer
+     ) { }
+@@ -14789,7 +14793,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler457 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler459 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -14832,7 +14836,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler458 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler460 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -14875,7 +14879,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler459 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler461 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -14912,7 +14916,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler460 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler462 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -14941,7 +14945,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler461 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler463 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -14970,7 +14974,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler462 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler464 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15007,7 +15011,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler463 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler465 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15048,7 +15052,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler464 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler466 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15083,7 +15087,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler465 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler467 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15112,7 +15116,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler466 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler468 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15149,7 +15153,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler467 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler469 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15178,7 +15182,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler468 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler470 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle281 mUniffiPtr{};
+@@ -15207,7 +15211,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler469 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler471 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mPath{};
+@@ -15244,7 +15248,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler470 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler472 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15281,7 +15285,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler471 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler473 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15324,7 +15328,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler472 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler474 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15353,7 +15357,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler473 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler475 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15402,7 +15406,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler474 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler476 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15451,7 +15455,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler475 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler477 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15494,7 +15498,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler476 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler478 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15531,7 +15535,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler477 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler479 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -15580,7 +15584,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler478 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler480 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4319 mUniffiPtr{};
+@@ -16247,6 +16251,43 @@ public:
+   }
+ };
+ class ScaffoldingCallHandler184 : public UniffiSyncCallHandler {
++private:
++  // LowerRustArgs stores the resulting arguments in these fields
++  FfiValueObjectHandle1890 mUniffiPtr{};
++
++  // MakeRustCall stores the result of the call in these fields
++  FfiValueRustBuffer mUniffiReturnValue{};
++
++public:
++  void LowerRustArgs(const dom::Sequence<dom::OwningUniFFIScaffoldingValue>& aArgs, ErrorResult& aError) override {
++    if (aArgs.Length() < 1) {
++      aError.ThrowUnknownError(nsPrintfCString("LowerRustArgs: Incorrect argument length for uniffi_fxcontainers_fn_method_containersstore_create_firedragon_private_container (expected: 1, actual: %zu)", aArgs.Length()));
++      return;
++    }
++    mUniffiPtr.Lower(aArgs[0], aError);
++    if (aError.Failed()) {
++      return;
++    }
++  }
++
++  void MakeRustCall(RustCallStatus* aOutStatus) override {
++    mUniffiReturnValue = FfiValueRustBuffer::FromRust(
++      uniffi_fxcontainers_fn_method_containersstore_create_firedragon_private_container(
++        mUniffiPtr.IntoRust(),
++        aOutStatus
++      )
++    );
++  }
++
++  virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
++    mUniffiReturnValue.Lift(
++      aCx,
++      &aDest.Construct(),
++      aError
++    );
++  }
++};
++class ScaffoldingCallHandler185 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16289,7 +16330,44 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler185 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler186 : public UniffiSyncCallHandler {
++private:
++  // LowerRustArgs stores the resulting arguments in these fields
++  FfiValueObjectHandle1890 mUniffiPtr{};
++
++  // MakeRustCall stores the result of the call in these fields
++  FfiValueRustBuffer mUniffiReturnValue{};
++
++public:
++  void LowerRustArgs(const dom::Sequence<dom::OwningUniFFIScaffoldingValue>& aArgs, ErrorResult& aError) override {
++    if (aArgs.Length() < 1) {
++      aError.ThrowUnknownError(nsPrintfCString("LowerRustArgs: Incorrect argument length for uniffi_fxcontainers_fn_method_containersstore_get_firedragon_private_container (expected: 1, actual: %zu)", aArgs.Length()));
++      return;
++    }
++    mUniffiPtr.Lower(aArgs[0], aError);
++    if (aError.Failed()) {
++      return;
++    }
++  }
++
++  void MakeRustCall(RustCallStatus* aOutStatus) override {
++    mUniffiReturnValue = FfiValueRustBuffer::FromRust(
++      uniffi_fxcontainers_fn_method_containersstore_get_firedragon_private_container(
++        mUniffiPtr.IntoRust(),
++        aOutStatus
++      )
++    );
++  }
++
++  virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
++    mUniffiReturnValue.Lift(
++      aCx,
++      &aDest.Construct(),
++      aError
++    );
++  }
++};
++class ScaffoldingCallHandler187 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16332,7 +16410,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler186 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler188 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16375,7 +16453,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler187 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler189 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16418,7 +16496,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler188 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler190 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16467,7 +16545,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler189 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler191 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16504,7 +16582,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler190 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler192 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16547,7 +16625,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler191 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler193 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16590,7 +16668,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler192 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler194 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16627,7 +16705,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler193 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler195 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16664,7 +16742,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler194 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler196 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16707,7 +16785,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler195 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler197 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16744,7 +16822,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler196 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler198 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16787,7 +16865,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler197 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler199 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16830,7 +16908,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler198 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler200 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16865,7 +16943,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler199 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler201 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16902,7 +16980,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler200 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler202 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16949,7 +17027,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler201 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler203 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -16978,7 +17056,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler202 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler204 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle1890 mUniffiPtr{};
+@@ -17041,9 +17119,9 @@ public:
+ };
+ 
+ #if defined(MOZ_UNIFFI_FIXTURES)
+-class ScaffoldingCallHandler494 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler501 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler494() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler501() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_f32,
+         ffi_uniffi_bindings_tests_rust_future_free_f32
+     ) { }
+@@ -17082,9 +17160,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler495 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler502 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler495() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler502() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_f64,
+         ffi_uniffi_bindings_tests_rust_future_free_f64
+     ) { }
+@@ -17123,9 +17201,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler496 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler503 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler496() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler503() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_i16,
+         ffi_uniffi_bindings_tests_rust_future_free_i16
+     ) { }
+@@ -17164,9 +17242,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler497 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler504 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler497() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler504() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_i32,
+         ffi_uniffi_bindings_tests_rust_future_free_i32
+     ) { }
+@@ -17205,9 +17283,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler498 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler505 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler498() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler505() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_i64,
+         ffi_uniffi_bindings_tests_rust_future_free_i64
+     ) { }
+@@ -17246,9 +17324,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler499 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler506 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler499() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler506() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_i8,
+         ffi_uniffi_bindings_tests_rust_future_free_i8
+     ) { }
+@@ -17287,9 +17365,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler500 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler507 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler500() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler507() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -17328,9 +17406,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler501 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler508 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler501() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler508() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u64,
+         ffi_uniffi_bindings_tests_rust_future_free_u64
+     ) { }
+@@ -17369,9 +17447,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler502 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler509 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler502() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler509() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -17410,9 +17488,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler503 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler510 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler503() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler510() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u16,
+         ffi_uniffi_bindings_tests_rust_future_free_u16
+     ) { }
+@@ -17451,9 +17529,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler504 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler511 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler504() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler511() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u32,
+         ffi_uniffi_bindings_tests_rust_future_free_u32
+     ) { }
+@@ -17492,9 +17570,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler505 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler512 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler505() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler512() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u64,
+         ffi_uniffi_bindings_tests_rust_future_free_u64
+     ) { }
+@@ -17533,9 +17611,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler506 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler513 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler506() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler513() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u8,
+         ffi_uniffi_bindings_tests_rust_future_free_u8
+     ) { }
+@@ -17574,9 +17652,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler507 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler514 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler507() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler514() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -17615,9 +17693,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler508 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler515 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler508() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler515() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -17643,7 +17721,7 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler509 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler516 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle287 mInt{};
+@@ -17680,7 +17758,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler510 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler517 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint32_t> mValue{};
+@@ -17717,7 +17795,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler511 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler518 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint32_t> mValue{};
+@@ -17754,7 +17832,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler512 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler519 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mArg{};
+@@ -17791,7 +17869,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler513 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler520 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint32_t> mInput{};
+@@ -17820,7 +17898,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler514 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler521 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint32_t> mInput{};
+@@ -17849,7 +17927,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler515 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler522 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mTheArgument{};
+@@ -17886,7 +17964,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler516 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler523 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+ 
+@@ -17913,9 +17991,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler517 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler524 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler517() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler524() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u32,
+         ffi_uniffi_bindings_tests_rust_future_free_u32
+     ) { }
+@@ -17954,9 +18032,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler518 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler525 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler518() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler525() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -17988,9 +18066,9 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler519 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler526 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler519() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler526() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -18028,9 +18106,9 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler520 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler527 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler520() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler527() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -18075,9 +18153,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler521 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler528 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler521() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler528() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u32,
+         ffi_uniffi_bindings_tests_rust_future_free_u32
+     ) { }
+@@ -18116,9 +18194,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler522 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler529 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler522() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler529() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -18150,9 +18228,9 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler523 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler530 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler523() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler530() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -18190,9 +18268,9 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler524 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler531 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler524() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler531() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -18237,7 +18315,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler525 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler532 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle294 mCbi{};
+@@ -18274,7 +18352,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler526 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler533 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle294 mCbi{};
+@@ -18303,7 +18381,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler527 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler534 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle294 mCbi{};
+@@ -18338,7 +18416,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler528 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler535 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle294 mCbi{};
+@@ -18381,7 +18459,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler529 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler536 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mInt{};
+@@ -18418,7 +18496,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler530 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler537 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mInt{};
+@@ -18447,7 +18525,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler531 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler538 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mInt{};
+@@ -18482,7 +18560,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler532 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler539 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mInt{};
+@@ -18525,7 +18603,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler533 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler540 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle288 mInt{};
+@@ -18562,7 +18640,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler534 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler541 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mIntList{};
+@@ -18599,7 +18677,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler535 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler542 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<int8_t> mA{};
+@@ -18636,7 +18714,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler536 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler543 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mA{};
+@@ -18673,7 +18751,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler537 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler544 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mEn{};
+@@ -18710,7 +18788,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler538 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler545 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mRec{};
+@@ -18747,7 +18825,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler539 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler546 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint64_t> mHandle{};
+@@ -18784,7 +18862,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler540 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler547 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mEn{};
+@@ -18821,7 +18899,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler541 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler548 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mEn{};
+@@ -18858,7 +18936,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler542 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler549 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueFloat<float> mA{};
+@@ -18895,7 +18973,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler543 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler550 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueFloat<double> mA{};
+@@ -18932,7 +19010,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler544 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler551 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mA{};
+@@ -18969,7 +19047,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler545 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler552 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<int16_t> mA{};
+@@ -19006,7 +19084,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler546 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler553 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<int32_t> mA{};
+@@ -19043,7 +19121,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler547 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler554 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<int64_t> mA{};
+@@ -19080,7 +19158,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler548 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler555 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<int8_t> mA{};
+@@ -19117,7 +19195,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler549 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler556 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mA{};
+@@ -19154,7 +19232,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler550 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler557 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mRec{};
+@@ -19191,7 +19269,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler551 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler558 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mA{};
+@@ -19228,7 +19306,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler552 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler559 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mInt{};
+@@ -19265,7 +19343,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler553 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler560 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mIntList{};
+@@ -19302,7 +19380,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler554 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler561 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<int64_t> mTime{};
+@@ -19339,7 +19417,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler555 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler562 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueFloat<double> mTime{};
+@@ -19376,7 +19454,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler556 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler563 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueFloat<float> mTime{};
+@@ -19413,7 +19491,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler557 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler564 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint16_t> mA{};
+@@ -19450,7 +19528,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler558 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler565 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint32_t> mA{};
+@@ -19487,7 +19565,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler559 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler566 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint64_t> mA{};
+@@ -19524,7 +19602,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler560 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler567 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint8_t> mA{};
+@@ -19561,7 +19639,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler561 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler568 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mUrl{};
+@@ -19598,7 +19676,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler562 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler569 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mA{};
+@@ -19635,7 +19713,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler563 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler570 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint8_t> mA{};
+@@ -19732,7 +19810,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler564 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler571 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mInterfaces{};
+@@ -19769,7 +19847,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler565 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler572 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+ 
+@@ -19788,7 +19866,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler566 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler573 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle310 mCb{};
+@@ -19825,7 +19903,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler567 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler574 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint64_t> mCustom{};
+@@ -19862,7 +19940,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler568 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler575 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mEn{};
+@@ -19899,7 +19977,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler569 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler576 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle287 mInt{};
+@@ -19936,7 +20014,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler570 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler577 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mRec{};
+@@ -19973,7 +20051,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler571 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler578 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueRustBuffer mName{};
+@@ -20010,9 +20088,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler572 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler579 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler572() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler579() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -20051,9 +20129,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler573 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler580 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler573() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler580() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -20085,9 +20163,9 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler574 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler581 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler574() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler581() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_u32,
+         ffi_uniffi_bindings_tests_rust_future_free_u32
+     ) { }
+@@ -20126,9 +20204,9 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler575 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler582 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler575() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler582() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_void,
+         ffi_uniffi_bindings_tests_rust_future_free_void
+     ) { }
+@@ -20166,9 +20244,9 @@ public:
+   void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler576 : public UniffiAsyncCallHandler {
++class ScaffoldingCallHandler583 : public UniffiAsyncCallHandler {
+ public:
+-  ScaffoldingCallHandler576() : UniffiAsyncCallHandler(
++  ScaffoldingCallHandler583() : UniffiAsyncCallHandler(
+         ffi_uniffi_bindings_tests_rust_future_poll_rust_buffer,
+         ffi_uniffi_bindings_tests_rust_future_free_rust_buffer
+     ) { }
+@@ -20213,7 +20291,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler577 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler584 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+ 
+@@ -20240,7 +20318,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler578 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler585 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4519 mUniffiPtr{};
+@@ -20283,7 +20361,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler579 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler586 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle4519 mUniffiPtr{};
+@@ -20326,7 +20404,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler580 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler587 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueInt<uint32_t> mValue{};
+@@ -20363,7 +20441,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler581 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler588 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle287 mUniffiPtr{};
+@@ -20400,7 +20478,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler582 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler589 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle287 mUniffiPtr{};
+@@ -20437,7 +20515,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler583 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler590 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mUniffiPtr{};
+@@ -20466,7 +20544,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler584 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler591 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mUniffiPtr{};
+@@ -20503,7 +20581,7 @@ public:
+     );
+   }
+ };
+-class ScaffoldingCallHandler585 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler592 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mUniffiPtr{};
+@@ -20538,7 +20616,7 @@ public:
+   virtual void LiftSuccessfulCallResult(JSContext* aCx, dom::Optional<dom::OwningUniFFIScaffoldingValue>& aDest, ErrorResult& aError) override {
+   }
+ };
+-class ScaffoldingCallHandler586 : public UniffiSyncCallHandler {
++class ScaffoldingCallHandler593 : public UniffiSyncCallHandler {
+ private:
+   // LowerRustArgs stores the resulting arguments in these fields
+   FfiValueObjectHandle289 mUniffiPtr{};
+@@ -20953,12 +21031,6 @@ UniquePtr<UniffiSyncCallHandler> GetSyncCallHandler(uint64_t aId) {
+     case 181: {
+       return std::make_unique<ScaffoldingCallHandler181>();
+     }
+-    case 324: {
+-      return std::make_unique<ScaffoldingCallHandler324>();
+-    }
+-    case 325: {
+-      return std::make_unique<ScaffoldingCallHandler325>();
+-    }
+     case 326: {
+       return std::make_unique<ScaffoldingCallHandler326>();
+     }
+@@ -21349,12 +21421,12 @@ UniquePtr<UniffiSyncCallHandler> GetSyncCallHandler(uint64_t aId) {
+     case 455: {
+       return std::make_unique<ScaffoldingCallHandler455>();
+     }
++    case 456: {
++      return std::make_unique<ScaffoldingCallHandler456>();
++    }
+     case 457: {
+       return std::make_unique<ScaffoldingCallHandler457>();
+     }
+-    case 458: {
+-      return std::make_unique<ScaffoldingCallHandler458>();
+-    }
+     case 459: {
+       return std::make_unique<ScaffoldingCallHandler459>();
+     }
+@@ -21415,6 +21487,12 @@ UniquePtr<UniffiSyncCallHandler> GetSyncCallHandler(uint64_t aId) {
+     case 478: {
+       return std::make_unique<ScaffoldingCallHandler478>();
+     }
++    case 479: {
++      return std::make_unique<ScaffoldingCallHandler479>();
++    }
++    case 480: {
++      return std::make_unique<ScaffoldingCallHandler480>();
++    }
+ #endif /* !(defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS)) */
+ 
+     case 8: {
+@@ -21525,52 +21603,37 @@ UniquePtr<UniffiSyncCallHandler> GetSyncCallHandler(uint64_t aId) {
+     case 202: {
+       return std::make_unique<ScaffoldingCallHandler202>();
+     }
+-
+-#if defined(MOZ_UNIFFI_FIXTURES)
+-    case 509: {
+-      return std::make_unique<ScaffoldingCallHandler509>();
++    case 203: {
++      return std::make_unique<ScaffoldingCallHandler203>();
+     }
+-    case 510: {
+-      return std::make_unique<ScaffoldingCallHandler510>();
+-    }
+-    case 511: {
+-      return std::make_unique<ScaffoldingCallHandler511>();
+-    }
+-    case 512: {
+-      return std::make_unique<ScaffoldingCallHandler512>();
+-    }
+-    case 513: {
+-      return std::make_unique<ScaffoldingCallHandler513>();
+-    }
+-    case 514: {
+-      return std::make_unique<ScaffoldingCallHandler514>();
+-    }
+-    case 515: {
+-      return std::make_unique<ScaffoldingCallHandler515>();
++    case 204: {
++      return std::make_unique<ScaffoldingCallHandler204>();
+     }
++
++#if defined(MOZ_UNIFFI_FIXTURES)
+     case 516: {
+       return std::make_unique<ScaffoldingCallHandler516>();
+     }
+-    case 525: {
+-      return std::make_unique<ScaffoldingCallHandler525>();
++    case 517: {
++      return std::make_unique<ScaffoldingCallHandler517>();
+     }
+-    case 526: {
+-      return std::make_unique<ScaffoldingCallHandler526>();
++    case 518: {
++      return std::make_unique<ScaffoldingCallHandler518>();
+     }
+-    case 527: {
+-      return std::make_unique<ScaffoldingCallHandler527>();
++    case 519: {
++      return std::make_unique<ScaffoldingCallHandler519>();
+     }
+-    case 528: {
+-      return std::make_unique<ScaffoldingCallHandler528>();
++    case 520: {
++      return std::make_unique<ScaffoldingCallHandler520>();
+     }
+-    case 529: {
+-      return std::make_unique<ScaffoldingCallHandler529>();
++    case 521: {
++      return std::make_unique<ScaffoldingCallHandler521>();
+     }
+-    case 530: {
+-      return std::make_unique<ScaffoldingCallHandler530>();
++    case 522: {
++      return std::make_unique<ScaffoldingCallHandler522>();
+     }
+-    case 531: {
+-      return std::make_unique<ScaffoldingCallHandler531>();
++    case 523: {
++      return std::make_unique<ScaffoldingCallHandler523>();
+     }
+     case 532: {
+       return std::make_unique<ScaffoldingCallHandler532>();
+@@ -21692,26 +21755,26 @@ UniquePtr<UniffiSyncCallHandler> GetSyncCallHandler(uint64_t aId) {
+     case 571: {
+       return std::make_unique<ScaffoldingCallHandler571>();
+     }
+-    case 577: {
+-      return std::make_unique<ScaffoldingCallHandler577>();
++    case 572: {
++      return std::make_unique<ScaffoldingCallHandler572>();
+     }
+-    case 578: {
+-      return std::make_unique<ScaffoldingCallHandler578>();
++    case 573: {
++      return std::make_unique<ScaffoldingCallHandler573>();
+     }
+-    case 579: {
+-      return std::make_unique<ScaffoldingCallHandler579>();
++    case 574: {
++      return std::make_unique<ScaffoldingCallHandler574>();
+     }
+-    case 580: {
+-      return std::make_unique<ScaffoldingCallHandler580>();
++    case 575: {
++      return std::make_unique<ScaffoldingCallHandler575>();
+     }
+-    case 581: {
+-      return std::make_unique<ScaffoldingCallHandler581>();
++    case 576: {
++      return std::make_unique<ScaffoldingCallHandler576>();
+     }
+-    case 582: {
+-      return std::make_unique<ScaffoldingCallHandler582>();
++    case 577: {
++      return std::make_unique<ScaffoldingCallHandler577>();
+     }
+-    case 583: {
+-      return std::make_unique<ScaffoldingCallHandler583>();
++    case 578: {
++      return std::make_unique<ScaffoldingCallHandler578>();
+     }
+     case 584: {
+       return std::make_unique<ScaffoldingCallHandler584>();
+@@ -21722,6 +21785,27 @@ UniquePtr<UniffiSyncCallHandler> GetSyncCallHandler(uint64_t aId) {
+     case 586: {
+       return std::make_unique<ScaffoldingCallHandler586>();
+     }
++    case 587: {
++      return std::make_unique<ScaffoldingCallHandler587>();
++    }
++    case 588: {
++      return std::make_unique<ScaffoldingCallHandler588>();
++    }
++    case 589: {
++      return std::make_unique<ScaffoldingCallHandler589>();
++    }
++    case 590: {
++      return std::make_unique<ScaffoldingCallHandler590>();
++    }
++    case 591: {
++      return std::make_unique<ScaffoldingCallHandler591>();
++    }
++    case 592: {
++      return std::make_unique<ScaffoldingCallHandler592>();
++    }
++    case 593: {
++      return std::make_unique<ScaffoldingCallHandler593>();
++    }
+ #endif /* defined(MOZ_UNIFFI_FIXTURES) */
+ #if (!(defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS))) || (defined(MOZ_UNIFFI_FIXTURES))
+ #endif /* (!(defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS))) || (defined(MOZ_UNIFFI_FIXTURES)) */
+@@ -21748,34 +21832,13 @@ UniquePtr<UniffiAsyncCallHandler> GetAsyncCallHandler(uint64_t aId) {
+     case 178: {
+       return std::make_unique<ScaffoldingCallHandler178>();
+     }
+-    case 456: {
+-      return std::make_unique<ScaffoldingCallHandler456>();
++    case 458: {
++      return std::make_unique<ScaffoldingCallHandler458>();
+     }
+ #endif /* !(defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS)) */
+ 
+ 
+ #if defined(MOZ_UNIFFI_FIXTURES)
+-    case 494: {
+-      return std::make_unique<ScaffoldingCallHandler494>();
+-    }
+-    case 495: {
+-      return std::make_unique<ScaffoldingCallHandler495>();
+-    }
+-    case 496: {
+-      return std::make_unique<ScaffoldingCallHandler496>();
+-    }
+-    case 497: {
+-      return std::make_unique<ScaffoldingCallHandler497>();
+-    }
+-    case 498: {
+-      return std::make_unique<ScaffoldingCallHandler498>();
+-    }
+-    case 499: {
+-      return std::make_unique<ScaffoldingCallHandler499>();
+-    }
+-    case 500: {
+-      return std::make_unique<ScaffoldingCallHandler500>();
+-    }
+     case 501: {
+       return std::make_unique<ScaffoldingCallHandler501>();
+     }
+@@ -21800,44 +21863,65 @@ UniquePtr<UniffiAsyncCallHandler> GetAsyncCallHandler(uint64_t aId) {
+     case 508: {
+       return std::make_unique<ScaffoldingCallHandler508>();
+     }
+-    case 517: {
+-      return std::make_unique<ScaffoldingCallHandler517>();
++    case 509: {
++      return std::make_unique<ScaffoldingCallHandler509>();
+     }
+-    case 518: {
+-      return std::make_unique<ScaffoldingCallHandler518>();
++    case 510: {
++      return std::make_unique<ScaffoldingCallHandler510>();
+     }
+-    case 519: {
+-      return std::make_unique<ScaffoldingCallHandler519>();
++    case 511: {
++      return std::make_unique<ScaffoldingCallHandler511>();
+     }
+-    case 520: {
+-      return std::make_unique<ScaffoldingCallHandler520>();
++    case 512: {
++      return std::make_unique<ScaffoldingCallHandler512>();
+     }
+-    case 521: {
+-      return std::make_unique<ScaffoldingCallHandler521>();
++    case 513: {
++      return std::make_unique<ScaffoldingCallHandler513>();
+     }
+-    case 522: {
+-      return std::make_unique<ScaffoldingCallHandler522>();
++    case 514: {
++      return std::make_unique<ScaffoldingCallHandler514>();
+     }
+-    case 523: {
+-      return std::make_unique<ScaffoldingCallHandler523>();
++    case 515: {
++      return std::make_unique<ScaffoldingCallHandler515>();
+     }
+     case 524: {
+       return std::make_unique<ScaffoldingCallHandler524>();
+     }
+-    case 572: {
+-      return std::make_unique<ScaffoldingCallHandler572>();
++    case 525: {
++      return std::make_unique<ScaffoldingCallHandler525>();
+     }
+-    case 573: {
+-      return std::make_unique<ScaffoldingCallHandler573>();
++    case 526: {
++      return std::make_unique<ScaffoldingCallHandler526>();
+     }
+-    case 574: {
+-      return std::make_unique<ScaffoldingCallHandler574>();
++    case 527: {
++      return std::make_unique<ScaffoldingCallHandler527>();
+     }
+-    case 575: {
+-      return std::make_unique<ScaffoldingCallHandler575>();
++    case 528: {
++      return std::make_unique<ScaffoldingCallHandler528>();
+     }
+-    case 576: {
+-      return std::make_unique<ScaffoldingCallHandler576>();
++    case 529: {
++      return std::make_unique<ScaffoldingCallHandler529>();
++    }
++    case 530: {
++      return std::make_unique<ScaffoldingCallHandler530>();
++    }
++    case 531: {
++      return std::make_unique<ScaffoldingCallHandler531>();
++    }
++    case 579: {
++      return std::make_unique<ScaffoldingCallHandler579>();
++    }
++    case 580: {
++      return std::make_unique<ScaffoldingCallHandler580>();
++    }
++    case 581: {
++      return std::make_unique<ScaffoldingCallHandler581>();
++    }
++    case 582: {
++      return std::make_unique<ScaffoldingCallHandler582>();
++    }
++    case 583: {
++      return std::make_unique<ScaffoldingCallHandler583>();
+     }
+ #endif /* defined(MOZ_UNIFFI_FIXTURES) */
+ #if (!(defined(MOZ_WIDGET_ANDROID) || defined(XP_IOS))) || (defined(MOZ_UNIFFI_FIXTURES))

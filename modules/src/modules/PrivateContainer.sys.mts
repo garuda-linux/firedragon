@@ -1,20 +1,17 @@
-interface ContextualIdentity {
+interface Container {
     userContextId: number;
-    public: boolean;
-    icon: string;
-    color: string;
-    name?: string;
-    l10nId?: string;
-    firedragonPrivateContainer?: boolean;
 }
 
 const lazy = {} as {
     ContextualIdentityService: {
-        _lastUserContextId: number;
-        _identities: ContextualIdentity[];
+        _store: {
+            getFiredragonPrivateContainer(): Container;
+            createFiredragonPrivateContainer(): Container;
+        };
+        _toIdentity(container: Container): any;
         ensureDataReady(): void;
         saveSoon(): void;
-        getIdentityObserverOutput(identity: ContextualIdentity): unknown & nsISupports;
+        getIdentityObserverOutput(identity: any): unknown & nsISupports;
         countContainerTabs(userContextId: number): number;
         closeContainerTabs(userContextId: number): Promise<void>;
     };
@@ -38,7 +35,7 @@ export const PrivateContainer = new (class {
     constructor() {
         lazy.ContextualIdentityService.ensureDataReady();
 
-        this.userContextId = this.getOrCreatePrivateContainer();
+        this.userContextId = this.getOrCreatePrivateContainer().userContextId;
     }
 
     disableBrowserHistory(browser: XULBrowserElement) {
@@ -66,30 +63,19 @@ export const PrivateContainer = new (class {
         }
     }
 
-    private getOrCreatePrivateContainer(): number {
-        return (
-            lazy.ContextualIdentityService._identities.find(
-                (identity: ContextualIdentity) => identity.firedragonPrivateContainer,
-            )?.userContextId ?? this.createPrivateContainer()
-        );
+    private getOrCreatePrivateContainer(): Container {
+        return lazy.ContextualIdentityService._store.getFiredragonPrivateContainer() ?? this.createPrivateContainer();
     }
 
-    private createPrivateContainer(): number {
-        const userContextId = ++lazy.ContextualIdentityService._lastUserContextId,
-            identity: ContextualIdentity = {
-                userContextId,
-                public: true,
-                icon: 'chill',
-                color: 'purple',
-                l10nId: 'firedragon-private-container',
-                firedragonPrivateContainer: true,
-            };
-        lazy.ContextualIdentityService._identities.push(identity);
+    private createPrivateContainer(): Container {
+        const privateContainer = lazy.ContextualIdentityService._store.createFiredragonPrivateContainer();
         lazy.ContextualIdentityService.saveSoon();
         Services.obs.notifyObservers(
-            lazy.ContextualIdentityService.getIdentityObserverOutput(identity),
+            lazy.ContextualIdentityService.getIdentityObserverOutput(
+                lazy.ContextualIdentityService._toIdentity(privateContainer),
+            ),
             'contextual-identity-created',
         );
-        return userContextId;
+        return privateContainer;
     }
 })();

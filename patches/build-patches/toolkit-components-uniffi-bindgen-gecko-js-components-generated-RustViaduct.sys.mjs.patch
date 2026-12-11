@@ -1,0 +1,13 @@
+diff --git a/toolkit/components/uniffi-bindgen-gecko-js/components/generated/RustViaduct.sys.mjs b/toolkit/components/uniffi-bindgen-gecko-js/components/generated/RustViaduct.sys.mjs
+index 27bcf7e31bf4..6ab225614d14 100644
+--- a/toolkit/components/uniffi-bindgen-gecko-js/components/generated/RustViaduct.sys.mjs
++++ b/toolkit/components/uniffi-bindgen-gecko-js/components/generated/RustViaduct.sys.mjs
+@@ -1530,7 +1530,7 @@ export class BackendImpl extends Backend {
+         FfiConverterTypeRequest.checkType(request);
+         FfiConverterTypeClientSettings.checkType(settings);
+         const result = await UniFFIScaffolding.callAsync(
+-            456, // uniffi_viaduct_fn_method_backend_send_request
++            458, // uniffi_viaduct_fn_method_backend_send_request
+             FfiConverterTypeBackend.lowerReceiver(this),
+             FfiConverterTypeRequest.lower(request),
+             FfiConverterTypeClientSettings.lower(settings),

@@ -1,0 +1,77 @@
+diff --git a/third_party/application-services/components/fxcontainers/src/store.rs b/third_party/application-services/components/fxcontainers/src/store.rs
+index 07006825b355..f9625b04683f 100644
+--- a/third_party/application-services/components/fxcontainers/src/store.rs
++++ b/third_party/application-services/components/fxcontainers/src/store.rs
+@@ -4,8 +4,10 @@
+ 
+ use error_support::handle_error;
+ use parking_lot::{Mutex, MutexGuard, RwLock, RwLockReadGuard};
++use serde_json::Value;
+ 
+ use crate::container::Container;
++use crate::ContainerLabel;
+ use crate::data::{ContainersData, Identity, SiteAssociationData, MAX_USER_CONTEXT_ID};
+ use crate::defaults::{self, DefaultIdentity};
+ use crate::definitions::{ContainerColor, ContainerIcon};
+@@ -442,6 +444,42 @@ impl ContainersStore {
+             })
+             .collect()
+     }
++
++    #[handle_error(StoreError)]
++    pub fn get_firedragon_private_container(&self) -> Result<Option<Container>, StoreError> {
++        Ok(self.data()
++            .identities
++            .iter()
++            .find(|identity| identity.extra.get("firedragonPrivateContainer").and_then(|value| value.as_bool()).is_some_and(|value| value))
++            .map(|identity| self.container(identity)))
++    }
++
++    #[handle_error(StoreError)]
++    pub fn create_firedragon_private_container(&self) -> Result<Container, StoreError> {
++        let identity = {
++            let mut data = self.data();
++
++            let mut identity = Identity {
++                user_context_id: next_user_context_id(&mut data)?,
++                public: true,
++                icon: String::from("chill"),
++                color: String::from("purple"),
++                name: None,
++                policy: false,
++                policy_id: None,
++                extra: Default::default(),
++            };
++            identity.extra.insert(String::from("firedragonPrivateContainer"), Value::Bool(true));
++
++            data.identities.push(identity.clone());
++
++            identity
++        };
++
++        self.persist();
++
++        Ok(self.container(&identity))
++    }
+ }
+ 
+ /// Reserves the next id, or reports that there is none left. The counter is
+@@ -467,10 +505,14 @@ impl ContainersStore {
+     /// Mirrors getUserContextLabel: only a public container falls back to the
+     /// label of the default identity that owns its id.
+     fn container(&self, identity: &Identity) -> Container {
+-        let default_label = identity
+-            .public
+-            .then(|| defaults::default_label(&self.default_identities, identity.user_context_id))
+-            .flatten();
++        let default_label = if identity.extra.get("firedragonPrivateContainer").and_then(|value| value.as_bool()).is_some_and(|value| value) {
++            Some(&ContainerLabel::FiredragonPrivateContainer)
++        } else {
++            identity
++                .public
++                .then(|| defaults::default_label(&self.default_identities, identity.user_context_id))
++                .flatten()
++        };
+ 
+         Container::from_identity(identity, default_label)
+     }

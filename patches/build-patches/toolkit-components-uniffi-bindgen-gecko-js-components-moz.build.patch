@@ -1,0 +1,12 @@
+diff --git a/toolkit/components/uniffi-bindgen-gecko-js/components/moz.build b/toolkit/components/uniffi-bindgen-gecko-js/components/moz.build
+index 2d449d025656..6a77c0f09f9b 100644
+--- a/toolkit/components/uniffi-bindgen-gecko-js/components/moz.build
++++ b/toolkit/components/uniffi-bindgen-gecko-js/components/moz.build
+@@ -32,6 +32,7 @@ if CONFIG["MOZ_WIDGET_TOOLKIT"] not in ("android", "uikit"):
+ 
+     RustLibrary(
+         "gkrust-uniffi-components",
++        cargo_crate_type="staticlib",
+         features=["mozbuild"],
+         output_category="uniffi-target",
+     )

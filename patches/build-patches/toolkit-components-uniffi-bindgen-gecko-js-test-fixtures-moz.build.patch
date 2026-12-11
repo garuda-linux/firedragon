@@ -1,0 +1,14 @@
+diff --git a/toolkit/components/uniffi-bindgen-gecko-js/test-fixtures/moz.build b/toolkit/components/uniffi-bindgen-gecko-js/test-fixtures/moz.build
+index 0876c91fdd5a..8b7183a38236 100644
+--- a/toolkit/components/uniffi-bindgen-gecko-js/test-fixtures/moz.build
++++ b/toolkit/components/uniffi-bindgen-gecko-js/test-fixtures/moz.build
+@@ -7,4 +7,8 @@
+ with Files("**"):
+     BUG_COMPONENT = ("Toolkit", "UniFFI Bindings")
+ 
+-RustLibrary("uniffi-bindgen-gecko-js-test-fixtures", output_category="uniffi-target")
++RustLibrary(
++    "uniffi-bindgen-gecko-js-test-fixtures",
++    cargo_crate_type="staticlib",
++    output_category="uniffi-target",
++)

@@ -1,0 +1,20 @@
+diff --git a/third_party/application-services/components/fxcontainers/src/definitions.rs b/third_party/application-services/components/fxcontainers/src/definitions.rs
+index 6553d15a4b34..614bd19d6fc3 100644
+--- a/third_party/application-services/components/fxcontainers/src/definitions.rs
++++ b/third_party/application-services/components/fxcontainers/src/definitions.rs
+@@ -115,6 +115,7 @@ pub enum ContainerLabel {
+     Work,
+     Banking,
+     Shopping,
++    FiredragonPrivateContainer,
+ }
+ 
+ impl ContainerLabel {
+@@ -128,6 +129,7 @@ impl ContainerLabel {
+             Self::Work => Some("user-context-work2"),
+             Self::Banking => Some("user-context-banking2"),
+             Self::Shopping => Some("user-context-shopping2"),
++            Self::FiredragonPrivateContainer => Some("firedragon-private-container"),
+         }
+     }
+ }
