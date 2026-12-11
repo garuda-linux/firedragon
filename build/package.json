@@ -14,7 +14,7 @@
     "dev": "tsdown"
   },
   "dependencies": {
-    "globby": "^16.2.4"
+    "globby": "^17.0.0"
   },
   "devDependencies": {
     "tsdown": "catalog:",
