@@ -1,5 +1,20 @@
 # FireDragon ChangeLog
 
+## [FireDragon v13.15.1](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.1) — 2026-12-11 — [`v13.15.0`…`v13.15.1`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.15.0...v13.15.1)
+
+### 🐛 Bug Fixes
+
+- Fix private container implementation — [`33921042…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/33921042db22bcb1c920a439a21664a9e8a93e00)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update deps — [`61d8d330…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/61d8d330daf97d07b8b4d9c00bf71e5dd71ab80b)
+- **builtin-addons/startpage:** Update deps — [`bfab6ba5…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/bfab6ba558f4b12009e5ebe74f49d840b7205c91)
+
+### ◀️ Revert
+
+- Revert "fix: Remove private tab due to incompatibilities" — [`1c2699bc…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/1c2699bc5e8997a819269b80a2bf0ad4ed47ef06)
+
 ## [FireDragon v13.15.0](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.0) — 2026-12-09 — [`v13.14.1`…`v13.15.0`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.14.1...v13.15.0)
 
 ### 🐛 Bug Fixes
