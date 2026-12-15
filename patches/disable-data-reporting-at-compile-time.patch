@@ -65,7 +65,7 @@ index a867365e94..e5c51d9573 100644
  
  def arcrc_path():
 diff --git a/python/sites/mach.txt b/python/sites/mach.txt
-index 8559159102..e0e6554502 100644
+index 3e2e4dc..54c8072 100644
 --- a/python/sites/mach.txt
 +++ b/python/sites/mach.txt
 @@ -58,7 +58,7 @@ pth:xpcom/geckoprocesstypes_generator
@@ -74,7 +74,7 @@ index 8559159102..e0e6554502 100644
  # and it has to be built from source.
 -pypi-optional:glean-sdk==71.2.0:telemetry will not be collected
 +# pypi-optional:glean-sdk==71.2.0:telemetry will not be collected
- pypi-optional:orjson>=3.10:json operations will be slower in various tools
+ pypi-optional:meteorjson>=3.12,<4:json operations will be slower in various tools
  # Mach gracefully handles the case where `psutil` is unavailable.
  # We aren't (yet) able to pin packages in automation, so we have to
 diff --git a/third_party/rust/glean-core/src/core/mod.rs b/third_party/rust/glean-core/src/core/mod.rs
