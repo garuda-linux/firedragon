@@ -17,8 +17,8 @@
   "devDependencies": {
     "git-cliff": "^2.14.2",
     "lerna": "^10.1.3",
-    "oxfmt": "^0.82.0",
-    "tsx": "^4.23.15",
+    "oxfmt": "^0.83.0",
+    "tsx": "^4.23.16",
     "zx": "^8.8.5"
   },
   "config": {
