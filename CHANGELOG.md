@@ -1,5 +1,15 @@
 # FireDragon ChangeLog
 
+## [FireDragon v13.15.2](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.2) — 2026-12-15 — [`v13.15.1`…`v13.15.2`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.15.1...v13.15.2)
+
+### ⚙️ Miscellaneous Tasks
+
+- Update to firefox v162.0.1 — [`624b0047…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/624b0047b1be4f03d5e4b75c08b456f971f86d35)
+- _(patches)_ Update librewolf patches v162.0.1-1 — [`a003ca38…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/a003ca3821d2eb6e2a05898fc758771ed19082ec)
+- Update deps — [`c51bb811…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/c51bb811b92b21850dcf303bbcb1494778394427)
+- Enable Docker-in-Docker for image jobs — [`95e32dd9…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/95e32dd9233f2c39579834ef385e14640a535253)
+- **builtin-addons/startpage:** Update deps — [`8acb7f03…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/8acb7f03996c174dc03e9c2643811af95fe0c388)
+
 ## [FireDragon v13.15.1](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.1) — 2026-12-11 — [`v13.15.0`…`v13.15.1`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.15.0...v13.15.1)
 
 ### 🐛 Bug Fixes
