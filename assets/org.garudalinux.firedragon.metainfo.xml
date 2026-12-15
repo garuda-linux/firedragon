@@ -42,6 +42,10 @@
   </screenshots>
   <content_rating type="oars-1.1"></content_rating>
   <releases>
+    <release version="v13.15.2" date="2026-12-15">
+      <url type="details">https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.2</url>
+      <description></description>
+    </release>
     <release version="v13.15.1" date="2026-12-11">
       <url type="details">https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.1</url>
       <description></description>
