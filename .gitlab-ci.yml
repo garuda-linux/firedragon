@@ -60,6 +60,7 @@ make-image:
     - docker build -f docker/make.dockerfile -t $MAKE_IMAGE .
     - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
     - docker push $MAKE_IMAGE
+  services: ['docker:29-dind']
 
 make-image:latest:
   stage: make-image:latest
@@ -77,6 +78,7 @@ make-image:latest:
     - docker tag $MAKE_IMAGE $CI_REGISTRY_IMAGE/make:$CI_COMMIT_TAG
     - docker login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
     - docker push -a $CI_REGISTRY_IMAGE/make
+  services: ['docker:29-dind']
 
 source:
   stage: source
