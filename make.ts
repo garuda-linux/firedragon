@@ -434,7 +434,7 @@ async function ciRelease() {
     }
 
     for (const artifact of artifacts) {
-        await $`curl --header 'JOB-TOKEN: '${$.env.CI_JOB_TOKEN} --upload-file '.dist/'${artifact.name} ${artifact.url}`;
+        await $`curl -f --header 'JOB-TOKEN: '${$.env.CI_JOB_TOKEN} --upload-file '.dist/'${artifact.name} ${artifact.url}`;
     }
 
     const technicalInformation = `Firefox: ${firefoxVersion}\nLibreWolf: ${librewolfVersion}`;
