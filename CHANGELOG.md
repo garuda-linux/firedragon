@@ -1,5 +1,20 @@
 # FireDragon ChangeLog
 
+## [FireDragon v13.15.3](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.3) — 2026-12-28 — [`v13.15.2`…`v13.15.3`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.15.2...v13.15.3)
+
+### 🐛 Bug Fixes
+
+- Fail on artifact upload errors — [`12eeee4c…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/12eeee4ce2e88255ca41dc1048ed3072ad84179d)
+
+### ⚙️ Miscellaneous Tasks
+
+- _(builtin-addons/settings)_ Update English (United States) translation — [`bfae290a…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/bfae290ae9057ab73fe4d31b8065203e51ea1e37)
+- _(builtin-addons/settings)_ Update Swedish translation — [`648c6070…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/648c60708cdbdb79eb676eceaabfe8404d626d7e)
+- _(l10n)_ Update French translation — [`aa6e0156…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/aa6e0156ae56a5d0b613f86af1685a8cb1f63bc9)
+- _(mozconfig)_ Restore previous windows build options — [`52c44965…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/52c449654e35a7195860633886120e02d7497b41)
+- Update deps — [`5f2c2a06…`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/commit/5f2c2a0643dab4fabdca3ec9b800e76198772612)
+- **builtin-addons/startpage:** Update deps — [`ebc32ea5…`](https://gitlab.com/garuda-linux/firedragon/startpage/-/commit/ebc32ea5f1ef4ff147ff330d8fa9b6bd35bff17d)
+
 ## [FireDragon v13.15.2](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/releases/v13.15.2) — 2026-12-15 — [`v13.15.1`…`v13.15.2`](https://gitlab.com/garuda-linux/firedragon/firedragon13/-/compare/v13.15.1...v13.15.2)
 
 ### ⚙️ Miscellaneous Tasks
