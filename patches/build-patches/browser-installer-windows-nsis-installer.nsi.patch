@@ -1,0 +1,16 @@
+diff --git a/browser/installer/windows/nsis/installer.nsi b/browser/installer/windows/nsis/installer.nsi
+index bdae08d33338..b0b85da20fb1 100755
+--- a/browser/installer/windows/nsis/installer.nsi
++++ b/browser/installer/windows/nsis/installer.nsi
+@@ -728,6 +728,11 @@ Section "-Application" APP_IDX
+     ; Add the registry keys for allowed certificates.
+     ${AddMaintCertKeys}
+   ${EndIf}
++!else
++  ${If} $RegHive == "HKLM"
++    ; Prevent an already installed maintenance service from updating us.
++    ${RemoveMaintCertKeys}
++  ${EndIf}
+ !endif
+ 
+ !ifdef MOZ_DEFAULT_BROWSER_AGENT

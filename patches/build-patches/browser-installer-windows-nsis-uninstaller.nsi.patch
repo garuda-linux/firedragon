@@ -1,0 +1,22 @@
+diff --git a/browser/installer/windows/nsis/uninstaller.nsi b/browser/installer/windows/nsis/uninstaller.nsi
+index 7a39e2f8134c..d6bd95a65536 100755
+--- a/browser/installer/windows/nsis/uninstaller.nsi
++++ b/browser/installer/windows/nsis/uninstaller.nsi
+@@ -743,7 +743,8 @@ Section "Uninstall"
+   ; uninstalls of Firefox-release with reinstalls of Firefox-release, for example.
+   WriteRegStr HKCU "Software\Mozilla\Firefox" "Uninstalled-${UpdateChannel}" "True"
+ 
+-!ifdef MOZ_MAINTENANCE_SERVICE
++  ; Always clean up the maintenance service, even if we are built without it, as
++  ; a previous version may have installed it.
+   ; Get the path the allowed cert is at and remove it
+   ; Keep this block of code last since it modfies the reg view
+   ServicesHelper::PathToUniqueRegistryPath "$INSTDIR"
+@@ -761,7 +762,6 @@ Section "Uninstall"
+     ${EndIf}
+   ${EndIf}
+   Call un.UninstallServiceIfNotUsed
+-!endif
+ 
+ !ifdef MOZ_BITS_DOWNLOAD
+   BitsUtils::CancelBitsJobsByName "MozillaUpdate $AppUserModelID"

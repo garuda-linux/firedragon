@@ -349,7 +349,7 @@ unsetDefault("startup.homepage_welcome_url.additional");
 /** [SECTION] UPDATES
  * disable windows specific update services.
  */
-defaultPref("app.update.service.enabled", true);
+defaultPref("app.update.service.enabled", false);
 unlock("app.update.service.enabled");
 
 /** [SECTION] OTHERS */

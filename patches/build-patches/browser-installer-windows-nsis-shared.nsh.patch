@@ -1,0 +1,36 @@
+diff --git a/browser/installer/windows/nsis/shared.nsh b/browser/installer/windows/nsis/shared.nsh
+index 8cd458bc305a..0a3d1802c5c3 100755
+--- a/browser/installer/windows/nsis/shared.nsh
++++ b/browser/installer/windows/nsis/shared.nsh
+@@ -918,6 +918,31 @@ FunctionEnd
+   Pop $R0
+ !macroend
+ !define AddMaintCertKeys "!insertmacro AddMaintCertKeys"
++!else
++; Removes the maintenance service certificate keys for the install dir, which
++; may have been added by a previous version that shipped the service. An already
++; installed service refuses to update an install dir that has no such key.
++!macro RemoveMaintCertKeys
++  Push $R0
++  ServicesHelper::PathToUniqueRegistryPath "$INSTDIR"
++  Pop $R0
++  ${If} $R0 != ""
++    ; We always use the 64bit registry for certs.
++    ${If} ${RunningX64}
++    ${OrIf} ${IsNativeARM64}
++      SetRegView 64
++    ${EndIf}
++    DeleteRegKey HKLM "$R0"
++    ${If} ${RunningX64}
++    ${OrIf} ${IsNativeARM64}
++      SetRegView lastused
++    ${EndIf}
++    ClearErrors
++  ${EndIf}
++  ; Restore the previously used value back
++  Pop $R0
++!macroend
++!define RemoveMaintCertKeys "!insertmacro RemoveMaintCertKeys"
+ !endif
+ 
+ !macro RegisterAccessibleMarshal

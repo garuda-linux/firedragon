@@ -1,0 +1,14 @@
+diff --git a/browser/installer/windows/nsis/uninstaller_helpers.nsh b/browser/installer/windows/nsis/uninstaller_helpers.nsh
+index 152861874be4..438843623efb 100644
+--- a/browser/installer/windows/nsis/uninstaller_helpers.nsh
++++ b/browser/installer/windows/nsis/uninstaller_helpers.nsh
+@@ -579,6 +579,9 @@ Function PostUpdateElevated
+       nsExec::Exec "$\"$INSTDIR\maintenanceservice_installer.exe$\""
+     ${EndIf}
+   ${EndIf}
++!else
++  ; Prevent an already installed maintenance service from updating us.
++  ${RemoveMaintCertKeys}
+ !endif
+ FunctionEnd
+ 
